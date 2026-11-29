@@ -1,45 +1,27 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/d9daceff-7861-437b-9192-9cc74934e31e" group-title="S8 TV" , 🟢 13:00 29/11 ⚽ Kawasaki Frontale vs Gamba Osaka (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/kawasaki-gamba-j1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/d9daceff-7861-437b-9192-9cc74934e31e" group-title="S8 TV" , 🟢 13:00 29/11 ⚽ Kawasaki Frontale vs Gamba Osaka (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/kawasaki-gamba-j1.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/42bf3b35-3530-47b4-aa46-3cfbde1306c4" group-title="S8 TV" , 🟢 14:30 29/11 ⚽ Incheon United vs Gangwon Football Club (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/incheon-gangwon-k1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/42bf3b35-3530-47b4-aa46-3cfbde1306c4" group-title="S8 TV" , 🟢 14:30 29/11 ⚽ Incheon United vs Gangwon Football Club (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/incheon-gangwon-k1.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/32f1ce73-f710-4d16-adf9-826f9d018f97" group-title="S8 TV" , 15:30 29/11 ⚽ Arema FC vs Persebaya Surabaya (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/arema-surabaya-idnsup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/32f1ce73-f710-4d16-adf9-826f9d018f97" group-title="S8 TV" , 15:30 29/11 ⚽ Arema FC vs Persebaya Surabaya (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/arema-surabaya-idnsup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c4e4a4d5-90da-4a05-b314-31bd1da42c9e" group-title="S8 TV" , 17:00 29/11 ⚽ FC Orenburg vs Rodina Moscow (NGƯỜI BẠC) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c4e4a4d5-90da-4a05-b314-31bd1da42c9e" group-title="S8 TV" , 🟢 17:00 29/11 ⚽ FC Orenburg vs Rodina Moscow (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/orenburg-rodina-rusprem/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c4e4a4d5-90da-4a05-b314-31bd1da42c9e" group-title="S8 TV" , 17:00 29/11 ⚽ FC Orenburg vs Rodina Moscow (NGƯỜI BẠC) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c4e4a4d5-90da-4a05-b314-31bd1da42c9e" group-title="S8 TV" , 🟢 17:00 29/11 ⚽ FC Orenburg vs Rodina Moscow (NGƯỜI BẠC) [flv]
 https://flv.lauthaitv.cc/live/orenburg-rodina-rusprem.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0bc62dcb-9c80-4289-aec5-dec2cbc1512d" group-title="S8 TV" , 17:00 29/11 ⚽ CLB Thanh Hoa vs Truong Tuoi Dong Nai (NGƯỜI RÂM) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0bc62dcb-9c80-4289-aec5-dec2cbc1512d" group-title="S8 TV" , 🟢 17:00 29/11 ⚽ CLB Thanh Hoa vs Truong Tuoi Dong Nai (NGƯỜI RÂM) [hls]
 https://hls.lauthaitv.cc/live/thanhhoa-dongnai-vleague/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0bc62dcb-9c80-4289-aec5-dec2cbc1512d" group-title="S8 TV" , 17:00 29/11 ⚽ CLB Thanh Hoa vs Truong Tuoi Dong Nai (NGƯỜI RÂM) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0bc62dcb-9c80-4289-aec5-dec2cbc1512d" group-title="S8 TV" , 🟢 17:00 29/11 ⚽ CLB Thanh Hoa vs Truong Tuoi Dong Nai (NGƯỜI RÂM) [flv]
 https://flv.lauthaitv.cc/live/thanhhoa-dongnai-vleague.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/13386047-ac5b-4962-a9c5-d8004dbfb290" group-title="S8 TV" , 18:00 29/11 ⚽ XM Hai Phong FC vs The Cong Viettel (NGƯỜI THỎ) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/13386047-ac5b-4962-a9c5-d8004dbfb290" group-title="S8 TV" , 🟢 18:00 29/11 ⚽ XM Hai Phong FC vs The Cong Viettel (NGƯỜI THỎ) [hls]
 https://hls.lauthaitv.cc/live/xmhp-thecong-vleague/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/13386047-ac5b-4962-a9c5-d8004dbfb290" group-title="S8 TV" , 18:00 29/11 ⚽ XM Hai Phong FC vs The Cong Viettel (NGƯỜI THỎ) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/13386047-ac5b-4962-a9c5-d8004dbfb290" group-title="S8 TV" , 🟢 18:00 29/11 ⚽ XM Hai Phong FC vs The Cong Viettel (NGƯỜI THỎ) [flv]
 https://flv.lauthaitv.cc/live/xmhp-thecong-vleague.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0946abad-0c60-4500-aef2-f2ddcea2dd92" group-title="S8 TV" , 18:30 29/11 ⚽ Udinese vs Fiorentina (NGƯỜI NẶN) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0946abad-0c60-4500-aef2-f2ddcea2dd92" group-title="S8 TV" , 🟢 18:30 29/11 ⚽ Udinese vs Fiorentina (NGƯỜI NẶN) [hls]
 https://hls.lauthaitv.cc/live/udin-fio-seriea/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0946abad-0c60-4500-aef2-f2ddcea2dd92" group-title="S8 TV" , 18:30 29/11 ⚽ Udinese vs Fiorentina (NGƯỜI NẶN) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0946abad-0c60-4500-aef2-f2ddcea2dd92" group-title="S8 TV" , 🟢 18:30 29/11 ⚽ Udinese vs Fiorentina (NGƯỜI NẶN) [flv]
 https://flv.lauthaitv.cc/live/udin-fio-seriea.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/229a7053-6f45-4ac9-b30e-1ae6478daae6" group-title="S8 TV" , 19:00 29/11 ⚽ Everton vs Liverpool (NGƯỜI RÂM) [hls]
