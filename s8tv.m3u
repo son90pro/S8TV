@@ -1,51 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/3ba88a36-a6a7-436a-b230-0bd41d599a9e" group-title="S8 TV" , 🟢 00:00 29/11 ⚽ Torino vs Lazio (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/torino-lazio-seriea/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/3ba88a36-a6a7-436a-b230-0bd41d599a9e" group-title="S8 TV" , 🟢 00:00 29/11 ⚽ Torino vs Lazio (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/torino-lazio-seriea.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a4fddd22-5f0b-433f-9629-110f4f97cb6c" group-title="S8 TV" , 🟢 00:30 29/11 ⚽ Ipswich Town vs Aston Villa (NGƯỜI CAT) [hls]
-https://hls.lauthaitv.cc/live/ips-ast-prem/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a4fddd22-5f0b-433f-9629-110f4f97cb6c" group-title="S8 TV" , 🟢 00:30 29/11 ⚽ Ipswich Town vs Aston Villa (NGƯỜI CAT) [flv]
-https://flv.lauthaitv.cc/live/ips-ast-prem.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6d34affe-5c18-4288-9c5f-3a88f8a294b7" group-title="S8 TV" , 🟢 00:30 29/11 ⚽ Elche vs Atletico Madrid (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/elche-atm-laliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6d34affe-5c18-4288-9c5f-3a88f8a294b7" group-title="S8 TV" , 🟢 00:30 29/11 ⚽ Elche vs Atletico Madrid (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/elche-atm-laliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e7e31240-7c5a-4964-afe8-879c84a89279" group-title="S8 TV" , 🟢 02:45 29/11 ⚽ Inter Milan vs Genoa (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/inter-genoa-seriea/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e7e31240-7c5a-4964-afe8-879c84a89279" group-title="S8 TV" , 🟢 02:45 29/11 ⚽ Inter Milan vs Genoa (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/inter-genoa-seriea.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/708629d1-761e-4507-aaad-1fd1509827b5" group-title="S8 TV" , 02:45 29/11 ⚽ Paris Saint Germain vs Lorient (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/psg-lorient-ligue1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/708629d1-761e-4507-aaad-1fd1509827b5" group-title="S8 TV" , 02:45 29/11 ⚽ Paris Saint Germain vs Lorient (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/psg-lorient-ligue1.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/aa8e2eac-2eed-4db3-ba40-88a4c964f6d4" group-title="S8 TV" , 03:00 29/11 ⚽ Real Madrid vs Deportivo Alavés (NGƯỜI CAT) [hls]
-https://hls.lauthaitv.cc/live/real-alaves-laliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/aa8e2eac-2eed-4db3-ba40-88a4c964f6d4" group-title="S8 TV" , 03:00 29/11 ⚽ Real Madrid vs Deportivo Alavés (NGƯỜI CAT) [flv]
-https://flv.lauthaitv.cc/live/real-alaves-laliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6cc4caee-bc65-4849-878c-184465fa71df" group-title="S8 TV" , 04:30 29/11 ⚽ Philadelphia Union vs New England Revolution (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/phila-neweng-mls/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6cc4caee-bc65-4849-878c-184465fa71df" group-title="S8 TV" , 04:30 29/11 ⚽ Philadelphia Union vs New England Revolution (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/phila-neweng-mls.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b4dddbdb-52b9-4f2d-bf35-012eb5680d4a" group-title="S8 TV" , 06:30 29/11 ⚽ FC Cincinnati vs Nashville FC (NGƯỜI SÓI) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b4dddbdb-52b9-4f2d-bf35-012eb5680d4a" group-title="S8 TV" , 🟢 06:30 29/11 ⚽ FC Cincinnati vs Nashville FC (NGƯỜI SÓI) [hls]
 https://hls.lauthaitv.cc/live/cincin-nashville-mls/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b4dddbdb-52b9-4f2d-bf35-012eb5680d4a" group-title="S8 TV" , 06:30 29/11 ⚽ FC Cincinnati vs Nashville FC (NGƯỜI SÓI) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b4dddbdb-52b9-4f2d-bf35-012eb5680d4a" group-title="S8 TV" , 🟢 06:30 29/11 ⚽ FC Cincinnati vs Nashville FC (NGƯỜI SÓI) [flv]
 https://flv.lauthaitv.cc/live/cincin-nashville-mls.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/25d9792e-22fa-4274-ab68-9aa491799004" group-title="S8 TV" , 08:30 29/11 ⚽ Los Angeles FC vs St.Louis City (NGƯỜI SÓI) [hls]
