@@ -1,39 +1,15 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b4dddbdb-52b9-4f2d-bf35-012eb5680d4a" group-title="S8 TV" , 🟢 06:30 29/11 ⚽ FC Cincinnati vs Nashville FC (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/cincin-nashville-mls/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b4dddbdb-52b9-4f2d-bf35-012eb5680d4a" group-title="S8 TV" , 🟢 06:30 29/11 ⚽ FC Cincinnati vs Nashville FC (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/cincin-nashville-mls.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/25d9792e-22fa-4274-ab68-9aa491799004" group-title="S8 TV" , 08:30 29/11 ⚽ Los Angeles FC vs St.Louis City (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/lafc-louis-mls/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/25d9792e-22fa-4274-ab68-9aa491799004" group-title="S8 TV" , 08:30 29/11 ⚽ Los Angeles FC vs St.Louis City (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/lafc-louis-mls.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ad9aa051-0608-4739-b587-8d56f6102f22" group-title="S8 TV" , 10:00 29/11 ⚽ Club America vs Rayados de Monterrey (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/clubamer-rayados-mexliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ad9aa051-0608-4739-b587-8d56f6102f22" group-title="S8 TV" , 10:00 29/11 ⚽ Club America vs Rayados de Monterrey (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/clubamer-rayados-mexliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ecb5532d-a152-4e6f-b63d-b2bd914fc2f3" group-title="S8 TV" , 12:00 29/11 ⚽ Yokohama F.Marinos vs FC Tokyo (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/yoko-tokyofc-j1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ecb5532d-a152-4e6f-b63d-b2bd914fc2f3" group-title="S8 TV" , 12:00 29/11 ⚽ Yokohama F.Marinos vs FC Tokyo (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/yoko-tokyofc-j1.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/d9daceff-7861-437b-9192-9cc74934e31e" group-title="S8 TV" , 13:00 29/11 ⚽ Kawasaki Frontale vs Gamba Osaka (NGƯỜI BẠC) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/d9daceff-7861-437b-9192-9cc74934e31e" group-title="S8 TV" , 🟢 13:00 29/11 ⚽ Kawasaki Frontale vs Gamba Osaka (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/kawasaki-gamba-j1/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/d9daceff-7861-437b-9192-9cc74934e31e" group-title="S8 TV" , 13:00 29/11 ⚽ Kawasaki Frontale vs Gamba Osaka (NGƯỜI BẠC) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/d9daceff-7861-437b-9192-9cc74934e31e" group-title="S8 TV" , 🟢 13:00 29/11 ⚽ Kawasaki Frontale vs Gamba Osaka (NGƯỜI BẠC) [flv]
 https://flv.lauthaitv.cc/live/kawasaki-gamba-j1.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/42bf3b35-3530-47b4-aa46-3cfbde1306c4" group-title="S8 TV" , 14:30 29/11 ⚽ Incheon United vs Gangwon Football Club (NGƯỜI TRÂU) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/42bf3b35-3530-47b4-aa46-3cfbde1306c4" group-title="S8 TV" , 🟢 14:30 29/11 ⚽ Incheon United vs Gangwon Football Club (NGƯỜI TRÂU) [hls]
 https://hls.lauthaitv.cc/live/incheon-gangwon-k1/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/42bf3b35-3530-47b4-aa46-3cfbde1306c4" group-title="S8 TV" , 14:30 29/11 ⚽ Incheon United vs Gangwon Football Club (NGƯỜI TRÂU) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/42bf3b35-3530-47b4-aa46-3cfbde1306c4" group-title="S8 TV" , 🟢 14:30 29/11 ⚽ Incheon United vs Gangwon Football Club (NGƯỜI TRÂU) [flv]
 https://flv.lauthaitv.cc/live/incheon-gangwon-k1.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/32f1ce73-f710-4d16-adf9-826f9d018f97" group-title="S8 TV" , 15:30 29/11 ⚽ Arema FC vs Persebaya Surabaya (NGƯỜI THỎ) [hls]
