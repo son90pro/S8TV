@@ -1,57 +1,33 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bae59623-ea7b-439c-acb4-ae259dab86e5" group-title="S8 TV" , 🟢 10:00 30/11 ⚽ Cruz Azul vs Club Leon (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/azul-leon-mexliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bae59623-ea7b-439c-acb4-ae259dab86e5" group-title="S8 TV" , 🟢 10:00 30/11 ⚽ Cruz Azul vs Club Leon (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/azul-leon-mexliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/fb31a486-db01-464e-ab9f-da42281ce272" group-title="S8 TV" , 16:00 30/11 ⚽ Thitsar Arman FC vs Yadanarbon FC (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/thitsar-yada-myapro/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/fb31a486-db01-464e-ab9f-da42281ce272" group-title="S8 TV" , 16:00 30/11 ⚽ Thitsar Arman FC vs Yadanarbon FC (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/thitsar-yada-myapro.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/50a4d525-3b2e-4d61-b2b7-5b1c52b6d00a" group-title="S8 TV" , 18:00 30/11 ⚽ Kudrivka vs Metalist Kharkiv (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/kudriv-metalist-ukrprem/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/50a4d525-3b2e-4d61-b2b7-5b1c52b6d00a" group-title="S8 TV" , 18:00 30/11 ⚽ Kudrivka vs Metalist Kharkiv (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/kudriv-metalist-ukrprem.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/39a498d9-de1e-4ead-b0c7-c9e954b699f5" group-title="S8 TV" , 19:45 30/11 ⚽ Gol Gohar FC vs Fajr Sepasi (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/gohar-fajr-irnpro/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/39a498d9-de1e-4ead-b0c7-c9e954b699f5" group-title="S8 TV" , 19:45 30/11 ⚽ Gol Gohar FC vs Fajr Sepasi (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/gohar-fajr-irnpro.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/7852d4b1-b560-4cfd-ab8c-a881311ce0be" group-title="S8 TV" , 21:00 30/11 ⚽ Ural Yekaterinburg vs Shinnik Yaroslavl (NGƯỜI CAT) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/7852d4b1-b560-4cfd-ab8c-a881311ce0be" group-title="S8 TV" , 🟢 21:00 30/11 ⚽ Ural Yekaterinburg vs Shinnik Yaroslavl (NGƯỜI CAT) [hls]
 https://hls.lauthaitv.cc/live/ural-shinnik-rus1st/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/7852d4b1-b560-4cfd-ab8c-a881311ce0be" group-title="S8 TV" , 21:00 30/11 ⚽ Ural Yekaterinburg vs Shinnik Yaroslavl (NGƯỜI CAT) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/7852d4b1-b560-4cfd-ab8c-a881311ce0be" group-title="S8 TV" , 🟢 21:00 30/11 ⚽ Ural Yekaterinburg vs Shinnik Yaroslavl (NGƯỜI CAT) [flv]
 https://flv.lauthaitv.cc/live/ural-shinnik-rus1st.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9eedd4c5-fef4-4818-8374-69c08b42b01b" group-title="S8 TV" , 22:00 30/11 ⚽ Gandzasar Kapan vs Alashkert (NGƯỜI TRÂU) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9eedd4c5-fef4-4818-8374-69c08b42b01b" group-title="S8 TV" , 🟢 22:00 30/11 ⚽ Gandzasar Kapan vs Alashkert (NGƯỜI TRÂU) [hls]
 https://hls.lauthaitv.cc/live/gandzasar-alashkert-armprem/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9eedd4c5-fef4-4818-8374-69c08b42b01b" group-title="S8 TV" , 22:00 30/11 ⚽ Gandzasar Kapan vs Alashkert (NGƯỜI TRÂU) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9eedd4c5-fef4-4818-8374-69c08b42b01b" group-title="S8 TV" , 🟢 22:00 30/11 ⚽ Gandzasar Kapan vs Alashkert (NGƯỜI TRÂU) [flv]
 https://flv.lauthaitv.cc/live/gandzasar-alashkert-armprem.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0797f3c8-1541-40b8-bd30-a52baf4cf7dc" group-title="S8 TV" , 22:30 30/11 ⚽ Australia U17 vs Senegal U17 (NGƯỜI RÂM) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/2e3d4aea-3a97-4437-b371-cf6d7a0b8998" group-title="S8 TV" , 🟢 22:30 30/11 ⚽ Spain U17 vs Uzbekistan U17 (NGƯỜI RÂM) [hls]
 https://hls.lauthaitv.cc/live/aus-sen-wcu17/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0797f3c8-1541-40b8-bd30-a52baf4cf7dc" group-title="S8 TV" , 22:30 30/11 ⚽ Australia U17 vs Senegal U17 (NGƯỜI RÂM) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/2e3d4aea-3a97-4437-b371-cf6d7a0b8998" group-title="S8 TV" , 🟢 22:30 30/11 ⚽ Spain U17 vs Uzbekistan U17 (NGƯỜI RÂM) [flv]
 https://flv.lauthaitv.cc/live/aus-sen-wcu17.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f5b7598b-3717-40f9-9dd8-b89b6c5abf85" group-title="S8 TV" , 23:00 30/11 ⚽ Goztepe vs Trabzonspor (NGƯỜI NẶN) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f5b7598b-3717-40f9-9dd8-b89b6c5abf85" group-title="S8 TV" , 🟢 23:00 30/11 ⚽ Goztepe vs Trabzonspor (NGƯỜI NẶN) [hls]
 https://hls.lauthaitv.cc/live/goztepe-trabz-tursup/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f5b7598b-3717-40f9-9dd8-b89b6c5abf85" group-title="S8 TV" , 23:00 30/11 ⚽ Goztepe vs Trabzonspor (NGƯỜI NẶN) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f5b7598b-3717-40f9-9dd8-b89b6c5abf85" group-title="S8 TV" , 🟢 23:00 30/11 ⚽ Goztepe vs Trabzonspor (NGƯỜI NẶN) [flv]
 https://flv.lauthaitv.cc/live/goztepe-trabz-tursup.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/290f401f-fd06-4e74-a0a2-f173cd6f5911" group-title="S8 TV" , 23:00 30/11 ⚽ Shakhtar Donestk vs FC Bukovyna Chernivtsi (NGƯỜI THỎ) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/290f401f-fd06-4e74-a0a2-f173cd6f5911" group-title="S8 TV" , 🟢 23:00 30/11 ⚽ Shakhtar Donestk vs FC Bukovyna Chernivtsi (NGƯỜI THỎ) [hls]
 https://hls.lauthaitv.cc/live/shakhtar-buko-ukrprem/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/290f401f-fd06-4e74-a0a2-f173cd6f5911" group-title="S8 TV" , 23:00 30/11 ⚽ Shakhtar Donestk vs FC Bukovyna Chernivtsi (NGƯỜI THỎ) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/290f401f-fd06-4e74-a0a2-f173cd6f5911" group-title="S8 TV" , 🟢 23:00 30/11 ⚽ Shakhtar Donestk vs FC Bukovyna Chernivtsi (NGƯỜI THỎ) [flv]
 https://flv.lauthaitv.cc/live/shakhtar-buko-ukrprem.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/56550bbb-4707-41ce-800c-0a01d7339936" group-title="S8 TV" , 23:30 30/11 ⚽ Fakel Voronezh vs Spartak Moscow (NGƯỜI NHỆN) [hls]
