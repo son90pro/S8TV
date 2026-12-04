@@ -1,45 +1,27 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/26dc5ca7-9a4d-4c77-9b66-cf3f1a023dfb" group-title="S8 TV" , 15:30 04/12 ⚽ Bali United vs PSM Makassar (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/bali-maka-idnsup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/26dc5ca7-9a4d-4c77-9b66-cf3f1a023dfb" group-title="S8 TV" , 15:30 04/12 ⚽ Bali United vs PSM Makassar (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/bali-maka-idnsup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/3804e53a-7579-43ce-9319-47f3e43f1925" group-title="S8 TV" , 16:30 04/12 ⚽ FC Tokyo vs Kawasaki Frontale (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/tokyo-kawasaki-j1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/3804e53a-7579-43ce-9319-47f3e43f1925" group-title="S8 TV" , 16:30 04/12 ⚽ FC Tokyo vs Kawasaki Frontale (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/tokyo-kawasaki-j1.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/77a85d93-97a0-4994-9997-809d505e5ae5" group-title="S8 TV" , 18:00 04/12 ⚽ Cong An Ho Chi Minh FC vs Thep Xanh Nam Dinh (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/cahcm-namdinh-vleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/77a85d93-97a0-4994-9997-809d505e5ae5" group-title="S8 TV" , 18:00 04/12 ⚽ Cong An Ho Chi Minh FC vs Thep Xanh Nam Dinh (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/cahcm-namdinh-vleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/37674ff8-8799-4d79-a1bb-bc6b4dd08faf" group-title="S8 TV" , 19:00 04/12 ⚽ Bhayangkara Presisi vs Persija Jakarta (NGƯỜI BẠC) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/37674ff8-8799-4d79-a1bb-bc6b4dd08faf" group-title="S8 TV" , 🟢 19:00 04/12 ⚽ Bhayangkara Presisi vs Persija Jakarta (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/bhayang-persija-idnsup/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/37674ff8-8799-4d79-a1bb-bc6b4dd08faf" group-title="S8 TV" , 19:00 04/12 ⚽ Bhayangkara Presisi vs Persija Jakarta (NGƯỜI BẠC) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/37674ff8-8799-4d79-a1bb-bc6b4dd08faf" group-title="S8 TV" , 🟢 19:00 04/12 ⚽ Bhayangkara Presisi vs Persija Jakarta (NGƯỜI BẠC) [flv]
 https://flv.lauthaitv.cc/live/bhayang-persija-idnsup.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/64ed6ac4-7178-4d9b-823f-56e5790561c6" group-title="S8 TV" , 19:40 04/12 ⚽ NEOM Sports Club vs Al Kholood (NGƯỜI THỎ) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/64ed6ac4-7178-4d9b-823f-56e5790561c6" group-title="S8 TV" , 🟢 19:40 04/12 ⚽ NEOM Sports Club vs Al Kholood (NGƯỜI THỎ) [hls]
 https://hls.lauthaitv.cc/live/neom-kholood-ksapro/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/64ed6ac4-7178-4d9b-823f-56e5790561c6" group-title="S8 TV" , 19:40 04/12 ⚽ NEOM Sports Club vs Al Kholood (NGƯỜI THỎ) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/64ed6ac4-7178-4d9b-823f-56e5790561c6" group-title="S8 TV" , 🟢 19:40 04/12 ⚽ NEOM Sports Club vs Al Kholood (NGƯỜI THỎ) [flv]
 https://flv.lauthaitv.cc/live/neom-kholood-ksapro.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cbf44ec5-f2c0-4bcb-9c29-b13d62b9077a" group-title="S8 TV" , 19:55 04/12 ⚽ Al Khaleej Club vs Al Ittihad Club (NGƯỜI TRÂU) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cbf44ec5-f2c0-4bcb-9c29-b13d62b9077a" group-title="S8 TV" , 🟢 19:55 04/12 ⚽ Al Khaleej Club vs Al Ittihad Club (NGƯỜI TRÂU) [hls]
 https://hls.lauthaitv.cc/live/khaleej-ittihad-ksapro/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cbf44ec5-f2c0-4bcb-9c29-b13d62b9077a" group-title="S8 TV" , 19:55 04/12 ⚽ Al Khaleej Club vs Al Ittihad Club (NGƯỜI TRÂU) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cbf44ec5-f2c0-4bcb-9c29-b13d62b9077a" group-title="S8 TV" , 🟢 19:55 04/12 ⚽ Al Khaleej Club vs Al Ittihad Club (NGƯỜI TRÂU) [flv]
 https://flv.lauthaitv.cc/live/khaleej-ittihad-ksapro.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bd4e87e1-f832-4375-b7b9-09fb4e32cdf8" group-title="S8 TV" , 21:00 04/12 ⚽ NK Aluminij vs NS Mura (NGƯỜI NẶN) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bd4e87e1-f832-4375-b7b9-09fb4e32cdf8" group-title="S8 TV" , 🟢 21:00 04/12 ⚽ NK Aluminij vs NS Mura (NGƯỜI NẶN) [hls]
 https://hls.lauthaitv.cc/live/alum-mura-slo1/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bd4e87e1-f832-4375-b7b9-09fb4e32cdf8" group-title="S8 TV" , 21:00 04/12 ⚽ NK Aluminij vs NS Mura (NGƯỜI NẶN) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bd4e87e1-f832-4375-b7b9-09fb4e32cdf8" group-title="S8 TV" , 🟢 21:00 04/12 ⚽ NK Aluminij vs NS Mura (NGƯỜI NẶN) [flv]
 https://flv.lauthaitv.cc/live/alum-mura-slo1.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/97b8548f-54aa-4513-82ce-9e68a84d6b98" group-title="S8 TV" , 22:00 04/12 ⚽ Serbia U17 vs France U17 (NGƯỜI RÂM) [hls]
