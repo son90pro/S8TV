@@ -1,27 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/57e8dad1-e084-4fff-b40e-9885627daee3" group-title="S8 TV" , 🟢 02:45 05/12 ⚽ Toulouse FC vs Paris Saint Germain (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/tou-psg-ligue1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/57e8dad1-e084-4fff-b40e-9885627daee3" group-title="S8 TV" , 🟢 02:45 05/12 ⚽ Toulouse FC vs Paris Saint Germain (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/tou-psg-ligue1.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5f5988b7-89eb-4955-8442-4ebc52328183" group-title="S8 TV" , 🟢 03:00 05/12 ⚽ Deportivo Alavés vs Espanyol (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/alaves-espan-laliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5f5988b7-89eb-4955-8442-4ebc52328183" group-title="S8 TV" , 🟢 03:00 05/12 ⚽ Deportivo Alavés vs Espanyol (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/alaves-espan-laliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a7486f06-0f48-4895-a1c6-81cc01771edd" group-title="S8 TV" , 06:00 05/12 ⚽ Club Guaraní vs Club Sportivo Trinidense (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/guara-trinide-parprim/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a7486f06-0f48-4895-a1c6-81cc01771edd" group-title="S8 TV" , 06:00 05/12 ⚽ Club Guaraní vs Club Sportivo Trinidense (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/guara-trinide-parprim.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b996b7d8-faf1-4d23-8691-de89a0cb6005" group-title="S8 TV" , 08:30 05/12 ⚽ Universitario De Deportes vs Sport Huancayo (NGƯỜI SÓI) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b996b7d8-faf1-4d23-8691-de89a0cb6005" group-title="S8 TV" , 🟢 08:30 05/12 ⚽ Universitario De Deportes vs Sport Huancayo (NGƯỜI SÓI) [hls]
 https://hls.lauthaitv.cc/live/deportes-huancayo-peru/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b996b7d8-faf1-4d23-8691-de89a0cb6005" group-title="S8 TV" , 08:30 05/12 ⚽ Universitario De Deportes vs Sport Huancayo (NGƯỜI SÓI) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b996b7d8-faf1-4d23-8691-de89a0cb6005" group-title="S8 TV" , 🟢 08:30 05/12 ⚽ Universitario De Deportes vs Sport Huancayo (NGƯỜI SÓI) [flv]
 https://flv.lauthaitv.cc/live/deportes-huancayo-peru.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c575be95-1c8c-4832-a075-e2c1c9507018" group-title="S8 TV" , 11:00 05/12 ⚽ JEF United Chiba vs Kashima Antlers (NGƯỜI BẠC) [hls]
