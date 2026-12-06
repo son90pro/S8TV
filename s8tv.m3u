@@ -1,39 +1,21 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c26c58d3-503a-4353-9634-9f7a68798993" group-title="S8 TV" , 🟢 02:45 06/12 ⚽ Napoli vs Lecce (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/napoli-lecce-seriea/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c26c58d3-503a-4353-9634-9f7a68798993" group-title="S8 TV" , 🟢 02:45 06/12 ⚽ Napoli vs Lecce (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/napoli-lecce-seriea.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/15c4a740-60d8-423f-ab58-02bee7fa4d0f" group-title="S8 TV" , 🟢 03:00 06/12 ⚽ Brentford vs Manchester City (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/bre-mnc-prem/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/15c4a740-60d8-423f-ab58-02bee7fa4d0f" group-title="S8 TV" , 🟢 03:00 06/12 ⚽ Brentford vs Manchester City (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/bre-mnc-prem.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a0bd08e7-3728-4a86-a2f3-c65424cab394" group-title="S8 TV" , 🟢 03:00 06/12 ⚽ FC Barcelona vs RC Celta (NGƯỜI RÂM) [hls]
-https://hls.lauthaitv.cc/live/barce-celta-laliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a0bd08e7-3728-4a86-a2f3-c65424cab394" group-title="S8 TV" , 🟢 03:00 06/12 ⚽ FC Barcelona vs RC Celta (NGƯỜI RÂM) [flv]
-https://flv.lauthaitv.cc/live/barce-celta-laliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1d427c89-e8af-44b4-bfc2-be05abcf46f5" group-title="S8 TV" , 🟢 04:00 06/12 ⚽ Sporting Braga vs FC Arouca (NGƯỜI CÁO) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1d427c89-e8af-44b4-bfc2-be05abcf46f5" group-title="S8 TV" , 🟢 03:30 06/12 ⚽ Sporting Braga vs FC Arouca (NGƯỜI CÁO) [hls]
 https://hls.lauthaitv.cc/live/braga-arouca-ligapor/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1d427c89-e8af-44b4-bfc2-be05abcf46f5" group-title="S8 TV" , 🟢 04:00 06/12 ⚽ Sporting Braga vs FC Arouca (NGƯỜI CÁO) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1d427c89-e8af-44b4-bfc2-be05abcf46f5" group-title="S8 TV" , 🟢 03:30 06/12 ⚽ Sporting Braga vs FC Arouca (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/braga-arouca-ligapor.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/deff82f9-aaba-486d-b5d8-5bb7d7749bd6" group-title="S8 TV" , 07:00 06/12 ⚽ Nacional Montevideo vs CA Juventud (NGƯỜI SÓI) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/deff82f9-aaba-486d-b5d8-5bb7d7749bd6" group-title="S8 TV" , 🟢 07:00 06/12 ⚽ Nacional Montevideo vs CA Juventud (NGƯỜI SÓI) [hls]
 https://hls.lauthaitv.cc/live/nacional-juventud-urucup/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/deff82f9-aaba-486d-b5d8-5bb7d7749bd6" group-title="S8 TV" , 07:00 06/12 ⚽ Nacional Montevideo vs CA Juventud (NGƯỜI SÓI) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/deff82f9-aaba-486d-b5d8-5bb7d7749bd6" group-title="S8 TV" , 🟢 07:00 06/12 ⚽ Nacional Montevideo vs CA Juventud (NGƯỜI SÓI) [flv]
 https://flv.lauthaitv.cc/live/nacional-juventud-urucup.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bae59623-ea7b-439c-acb4-ae259dab86e5" group-title="S8 TV" , 10:00 06/12 ⚽ Cruz Azul vs Toluca (NGƯỜI SÓI) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bae59623-ea7b-439c-acb4-ae259dab86e5" group-title="S8 TV" , 🟢 10:00 06/12 ⚽ Cruz Azul vs Toluca (NGƯỜI SÓI) [hls]
 https://hls.lauthaitv.cc/live/cruz-toluca-mexliga/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bae59623-ea7b-439c-acb4-ae259dab86e5" group-title="S8 TV" , 10:00 06/12 ⚽ Cruz Azul vs Toluca (NGƯỜI SÓI) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bae59623-ea7b-439c-acb4-ae259dab86e5" group-title="S8 TV" , 🟢 10:00 06/12 ⚽ Cruz Azul vs Toluca (NGƯỜI SÓI) [flv]
 https://flv.lauthaitv.cc/live/cruz-toluca-mexliga.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6f13fa62-5cbf-4f07-bc7a-00f3dc7f1040" group-title="S8 TV" , 12:00 06/12 ⚽ Sanfrecce Hiroshima vs Vissel Kobe (NGƯỜI BẠC) [hls]
