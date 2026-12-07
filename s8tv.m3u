@@ -1,27 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/32cde353-0b61-423d-9465-8d4e8487a024" group-title="S8 TV" , 🟢 06:30 07/12 ⚽ Vancouver Whitecaps vs San Jose Earthquakes (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/vancou-sanjose-mls/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/32cde353-0b61-423d-9465-8d4e8487a024" group-title="S8 TV" , 🟢 06:30 07/12 ⚽ Vancouver Whitecaps vs San Jose Earthquakes (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/vancou-sanjose-mls.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6c2726a3-c851-4fb0-9b1b-786586e10bef" group-title="S8 TV" , 08:00 07/12 ⚽ Rosario Central vs Boca Juniors (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/rosario-boca-argdiv1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6c2726a3-c851-4fb0-9b1b-786586e10bef" group-title="S8 TV" , 08:00 07/12 ⚽ Rosario Central vs Boca Juniors (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/rosario-boca-argdiv1.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/083db3d7-9a70-4012-98a2-b6dfc1472694" group-title="S8 TV" , 09:07 07/12 ⚽ Club Deportivo Guadalajara vs Rayados de Monterrey (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/guada-rayados-mexliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/083db3d7-9a70-4012-98a2-b6dfc1472694" group-title="S8 TV" , 09:07 07/12 ⚽ Club Deportivo Guadalajara vs Rayados de Monterrey (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/guada-rayados-mexliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b547a8ab-3416-4cdc-b3cd-de4291abc5ef" group-title="S8 TV" , 15:30 07/12 ⚽ Rans Nusantara FC vs Barito Putera (NGƯỜI BẠC) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b547a8ab-3416-4cdc-b3cd-de4291abc5ef" group-title="S8 TV" , 🟢 15:30 07/12 ⚽ Rans Nusantara FC vs Barito Putera (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/rans-bario-idnchamp/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b547a8ab-3416-4cdc-b3cd-de4291abc5ef" group-title="S8 TV" , 15:30 07/12 ⚽ Rans Nusantara FC vs Barito Putera (NGƯỜI BẠC) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b547a8ab-3416-4cdc-b3cd-de4291abc5ef" group-title="S8 TV" , 🟢 15:30 07/12 ⚽ Rans Nusantara FC vs Barito Putera (NGƯỜI BẠC) [flv]
 https://flv.lauthaitv.cc/live/rans-bario-idnchamp.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/90f1e449-83b7-48ce-a561-eae96a8b1382" group-title="S8 TV" , 18:00 07/12 ⚽ SHB Da Nang vs The Cong Viettel (NGƯỜI NẶN) [hls]
