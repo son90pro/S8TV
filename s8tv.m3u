@@ -1,11 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6fe4e26e-4613-4a89-b8bc-8fe43420da35" group-title="S8 TV" , 🟢 06:00 08/12 ⚽ Independiente Petrolero vs The Strongest (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/petro-strong-bolprim/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6fe4e26e-4613-4a89-b8bc-8fe43420da35" group-title="S8 TV" , 🟢 06:00 08/12 ⚽ Independiente Petrolero vs The Strongest (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/petro-strong-bolprim.flv
-
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b6aebfaf-e10a-4814-aab7-f147cab93b49" group-title="S8 TV" , 15:30 08/12 ⚽ PSM Makassar vs Persik Kediri (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/makass-kediri-idnsup/index.m3u8
 
