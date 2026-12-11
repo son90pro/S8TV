@@ -1,63 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bae59623-ea7b-439c-acb4-ae259dab86e5" group-title="S8 TV" , 09:00 11/12 ⚽ Cruz Azul vs Club Deportivo Guadalajara (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/cruz-guada-mexliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bae59623-ea7b-439c-acb4-ae259dab86e5" group-title="S8 TV" , 09:00 11/12 ⚽ Cruz Azul vs Club Deportivo Guadalajara (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/cruz-guada-mexliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9603ae5f-ae0f-4297-878c-a55446a52f9b" group-title="S8 TV" , 15:40 11/12 ⚽ Adelaide United vs Macarthur FC (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/adelai-macar-aleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9603ae5f-ae0f-4297-878c-a55446a52f9b" group-title="S8 TV" , 15:40 11/12 ⚽ Adelaide United vs Macarthur FC (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/adelai-macar-aleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/abf66815-8530-47a5-8258-02cc9b201902" group-title="S8 TV" , 16:00 11/12 ⚽ Sabah FC vs Kuala Lumpur City FC (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/sabah-kuala-massup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/abf66815-8530-47a5-8258-02cc9b201902" group-title="S8 TV" , 16:00 11/12 ⚽ Sabah FC vs Kuala Lumpur City FC (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/sabah-kuala-massup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e079c2e7-3eb8-4796-81ed-51343960d889" group-title="S8 TV" , 17:00 11/12 ⚽ Van Hien vs Thep Can Tho (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/vanhien-cantho-vleague2/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e079c2e7-3eb8-4796-81ed-51343960d889" group-title="S8 TV" , 17:00 11/12 ⚽ Van Hien vs Thep Can Tho (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/vanhien-cantho-vleague2.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/363ddae0-f663-4fa1-b466-91446acb30d7" group-title="S8 TV" , 17:45 11/12 ⚽ Perth Glory vs Melbourne City (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/perth-melb-aleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/363ddae0-f663-4fa1-b466-91446acb30d7" group-title="S8 TV" , 17:45 11/12 ⚽ Perth Glory vs Melbourne City (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/perth-melb-aleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/16cfbe87-6672-477d-91ad-adfdf2c77a2a" group-title="S8 TV" , 18:00 11/12 ⚽ Thep Xanh Nam Dinh vs Song Lam Nghe An (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/namdinh-slna-vleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/16cfbe87-6672-477d-91ad-adfdf2c77a2a" group-title="S8 TV" , 18:00 11/12 ⚽ Thep Xanh Nam Dinh vs Song Lam Nghe An (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/namdinh-slna-vleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/253d5beb-5784-4982-9472-97f7d1ca707c" group-title="S8 TV" , 18:40 11/12 ⚽ Al Qadsiah vs Al Fateh (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/qad-fateh-ksapro/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/253d5beb-5784-4982-9472-97f7d1ca707c" group-title="S8 TV" , 18:40 11/12 ⚽ Al Qadsiah vs Al Fateh (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/qad-fateh-ksapro.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a5d1f27a-7fe6-4aea-b91d-b512eb0ac07a" group-title="S8 TV" , 19:15 11/12 ⚽ The Cong Viettel vs Hanoi FC (NGƯỜI RÂM) [hls]
-https://hls.lauthaitv.cc/live/thecong-hnfc-vleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a5d1f27a-7fe6-4aea-b91d-b512eb0ac07a" group-title="S8 TV" , 19:15 11/12 ⚽ The Cong Viettel vs Hanoi FC (NGƯỜI RÂM) [flv]
-https://flv.lauthaitv.cc/live/thecong-hnfc-vleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/21f28311-5b34-482a-829d-47522376b010" group-title="S8 TV" , 20:00 11/12 ⚽ Terengganu FC vs Kelantan Red Warrior (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/tereng-kelantan-massup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/21f28311-5b34-482a-829d-47522376b010" group-title="S8 TV" , 20:00 11/12 ⚽ Terengganu FC vs Kelantan Red Warrior (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/tereng-kelantan-massup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f14605f8-00ab-43a8-8cc2-1e5b9eb0e087" group-title="S8 TV" , 21:50 11/12 ⚽ Al Kholood vs Al Hilal (NGƯỜI RÂM) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f14605f8-00ab-43a8-8cc2-1e5b9eb0e087" group-title="S8 TV" , 🟢 21:50 11/12 ⚽ Al Kholood vs Al Hilal (NGƯỜI CÁO) [hls]
 https://hls.lauthaitv.cc/live/kholood-hilal-ksapro/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f14605f8-00ab-43a8-8cc2-1e5b9eb0e087" group-title="S8 TV" , 21:50 11/12 ⚽ Al Kholood vs Al Hilal (NGƯỜI RÂM) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f14605f8-00ab-43a8-8cc2-1e5b9eb0e087" group-title="S8 TV" , 🟢 21:50 11/12 ⚽ Al Kholood vs Al Hilal (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/kholood-hilal-ksapro.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ef10e759-5078-4bef-ae14-69b426d95d02" group-title="S8 TV" , 00:00 12/12 ⚽ Corum FK vs Amedspor (NGƯỜI CAT) [hls]
