@@ -1,140 +1,128 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/232029de-54c1-4acf-884b-98c58827f9c3" group-title="S8 TV" , 🟢 15:30 13/12 ⚽ Java United vs Persatuan Makassar (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/java-makassar-idnsup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/232029de-54c1-4acf-884b-98c58827f9c3" group-title="S8 TV" , 🟢 15:30 13/12 ⚽ Java United vs Persatuan Makassar (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/java-makassar-idnsup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0bc62dcb-9c80-4289-aec5-dec2cbc1512d" group-title="S8 TV" , 🟢 17:00 13/12 ⚽ CLB Thanh Hoa vs Cong An Ho Chi Minh FC (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/thanhhoa-cahcm-vleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0bc62dcb-9c80-4289-aec5-dec2cbc1512d" group-title="S8 TV" , 🟢 17:00 13/12 ⚽ CLB Thanh Hoa vs Cong An Ho Chi Minh FC (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/thanhhoa-cahcm-vleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/75e8091d-f7c4-416b-b2da-ede46bb495fb" group-title="S8 TV" , 🟢 17:30 13/12 ⚽ Kocaelispor vs Genclerbirligi (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/kocae-gencl-tursup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/75e8091d-f7c4-416b-b2da-ede46bb495fb" group-title="S8 TV" , 🟢 17:30 13/12 ⚽ Kocaelispor vs Genclerbirligi (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/kocae-gencl-tursup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/4ccf68ec-af09-41ba-a41a-e0718aa11d28" group-title="S8 TV" , 🟢 18:15 13/12 ⚽ PSV Eindhoven vs SC Telstar (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/psv-telstar-ned/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/4ccf68ec-af09-41ba-a41a-e0718aa11d28" group-title="S8 TV" , 🟢 18:15 13/12 ⚽ PSV Eindhoven vs SC Telstar (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/psv-telstar-ned.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a3a32955-385a-4c5d-8bed-41d67d84fcc5" group-title="S8 TV" , 18:30 13/12 ⚽ Lazio vs AS Roma (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/lazio-roma-seirea/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a3a32955-385a-4c5d-8bed-41d67d84fcc5" group-title="S8 TV" , 18:30 13/12 ⚽ Lazio vs AS Roma (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/lazio-roma-seirea.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/38236111-2589-453f-b03d-04f7cd5d70f5" group-title="S8 TV" , 19:15 13/12 ⚽ Cong An Ha Noi FC vs Hoang Anh Gia Lai (NGƯỜI RÂM) [hls]
-https://hls.lauthaitv.cc/live/cahn-hagl-vleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/38236111-2589-453f-b03d-04f7cd5d70f5" group-title="S8 TV" , 19:15 13/12 ⚽ Cong An Ha Noi FC vs Hoang Anh Gia Lai (NGƯỜI RÂM) [flv]
-https://flv.lauthaitv.cc/live/cahn-hagl-vleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/afc2c9b4-8dc2-4d1d-be66-2227dd99e271" group-title="S8 TV" , 20:00 13/12 ⚽ Atletico Madrid vs Valencia CF (NGƯỜI CAT) [hls]
-https://hls.lauthaitv.cc/live/atm-valen-laliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/afc2c9b4-8dc2-4d1d-be66-2227dd99e271" group-title="S8 TV" , 20:00 13/12 ⚽ Atletico Madrid vs Valencia CF (NGƯỜI CAT) [flv]
-https://flv.lauthaitv.cc/live/atm-valen-laliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/838760f6-9a08-41a2-aa0f-bcebec2a162a" group-title="S8 TV" , 20:00 13/12 ⚽ Caykur Rizespor vs İstanbul Başakşehir FK (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/caykur-basa-tursup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/838760f6-9a08-41a2-aa0f-bcebec2a162a" group-title="S8 TV" , 20:00 13/12 ⚽ Caykur Rizespor vs İstanbul Başakşehir FK (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/caykur-basa-tursup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/619c94a3-b8a2-4db8-ad9d-929867aafdf3" group-title="S8 TV" , 21:00 13/12 ⚽ Sunderland vs Nottingham Forest (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/sun-not-prem/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/619c94a3-b8a2-4db8-ad9d-929867aafdf3" group-title="S8 TV" , 21:00 13/12 ⚽ Sunderland vs Nottingham Forest (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/sun-not-prem.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0e085de9-4412-4fcc-afba-050ac2408f58" group-title="S8 TV" , 21:00 13/12 ⚽ Brighton Hove Albion vs Everton (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/bha-eve-prem/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0e085de9-4412-4fcc-afba-050ac2408f58" group-title="S8 TV" , 21:00 13/12 ⚽ Brighton Hove Albion vs Everton (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/bha-eve-prem.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cc8720ad-bed8-4a4a-b194-d167c37e18ac" group-title="S8 TV" , 21:00 13/12 ⚽ Arsenal vs Bournemouth AFC (NGƯỜI LỬNG) [hls]
-https://hls.lauthaitv.cc/live/ars-bou-prem/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cc8720ad-bed8-4a4a-b194-d167c37e18ac" group-title="S8 TV" , 21:00 13/12 ⚽ Arsenal vs Bournemouth AFC (NGƯỜI LỬNG) [flv]
-https://flv.lauthaitv.cc/live/ars-bou-prem.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e7e31240-7c5a-4964-afe8-879c84a89279" group-title="S8 TV" , 21:00 13/12 ⚽ Inter Milan vs Torino (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/inter-tori-seriea/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e7e31240-7c5a-4964-afe8-879c84a89279" group-title="S8 TV" , 21:00 13/12 ⚽ Inter Milan vs Torino (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/inter-tori-seriea.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1bd76e41-bfa1-496b-9bf2-2bb0fe3587fc" group-title="S8 TV" , 23:00 13/12 ⚽ Spain U17 vs Italy U17 (NGƯỜI RÂM) [hls]
-https://hls.lauthaitv.cc/live/esp-ita-wcu17/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1bd76e41-bfa1-496b-9bf2-2bb0fe3587fc" group-title="S8 TV" , 23:00 13/12 ⚽ Spain U17 vs Italy U17 (NGƯỜI RÂM) [flv]
-https://flv.lauthaitv.cc/live/esp-ita-wcu17.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ef4acf46-78e4-45ad-aaf6-746547441c62" group-title="S8 TV" , 23:30 13/12 ⚽ Coventry City vs Aston Villa (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/cov-ast-prem/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ef4acf46-78e4-45ad-aaf6-746547441c62" group-title="S8 TV" , 23:30 13/12 ⚽ Coventry City vs Aston Villa (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/cov-ast-prem.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/096c8493-28d8-4dfa-aa14-037734391547" group-title="S8 TV" , 23:30 13/12 ⚽ TSG Hoffenheim vs FC Bayern Munich (NGƯỜI LỬNG) [hls]
-https://hls.lauthaitv.cc/live/tsg-bayern-bun/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/096c8493-28d8-4dfa-aa14-037734391547" group-title="S8 TV" , 23:30 13/12 ⚽ TSG Hoffenheim vs FC Bayern Munich (NGƯỜI LỬNG) [flv]
-https://flv.lauthaitv.cc/live/tsg-bayern-bun.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/85e4d475-90c2-473d-ae60-e6195dd9ab33" group-title="S8 TV" , 00:30 14/12 ⚽ Real Sociedad vs Getafe (NGƯỜI CAT) [hls]
-https://hls.lauthaitv.cc/live/socie-getafe-laliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/85e4d475-90c2-473d-ae60-e6195dd9ab33" group-title="S8 TV" , 00:30 14/12 ⚽ Real Sociedad vs Getafe (NGƯỜI CAT) [flv]
-https://flv.lauthaitv.cc/live/socie-getafe-laliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ea0f6cec-d730-4a37-ab86-7eaf969b9f53" group-title="S8 TV" , 01:30 14/12 ⚽ SV Werder Bremen vs Bayer 04 Leverkusen (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/werder-lever-bun/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ea0f6cec-d730-4a37-ab86-7eaf969b9f53" group-title="S8 TV" , 01:30 14/12 ⚽ SV Werder Bremen vs Bayer 04 Leverkusen (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/werder-lever-bun.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/db1111dc-5183-4114-883a-7cd4a5b2189c" group-title="S8 TV" , 02:00 14/12 ⚽ Crystal Palace vs Manchester United (NGƯỜI RÂM) [hls]
-https://hls.lauthaitv.cc/live/cry-mun-prem/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/db1111dc-5183-4114-883a-7cd4a5b2189c" group-title="S8 TV" , 02:00 14/12 ⚽ Crystal Palace vs Manchester United (NGƯỜI RÂM) [flv]
-https://flv.lauthaitv.cc/live/cry-mun-prem.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c26c58d3-503a-4353-9634-9f7a68798993" group-title="S8 TV" , 02:45 14/12 ⚽ Napoli vs AC Milan (NGƯỜI CAT) [hls]
-https://hls.lauthaitv.cc/live/napo-milan-seriea/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c26c58d3-503a-4353-9634-9f7a68798993" group-title="S8 TV" , 02:45 14/12 ⚽ Napoli vs AC Milan (NGƯỜI CAT) [flv]
-https://flv.lauthaitv.cc/live/napo-milan-seriea.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/aa8e2eac-2eed-4db3-ba40-88a4c964f6d4" group-title="S8 TV" , 03:00 14/12 ⚽ Real Madrid vs CA Osasuna (NGƯỜI LỬNG) [hls]
-https://hls.lauthaitv.cc/live/real-osasu-laliga/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/aa8e2eac-2eed-4db3-ba40-88a4c964f6d4" group-title="S8 TV" , 03:00 14/12 ⚽ Real Madrid vs CA Osasuna (NGƯỜI LỬNG) [flv]
-https://flv.lauthaitv.cc/live/real-osasu-laliga.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a73d5e80-072d-4189-aed9-9acff737a8a0" group-title="S8 TV" , 05:00 14/12 ⚽ Alianza Lima vs Universitario De Deportes (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/alian-deportes-peru/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a73d5e80-072d-4189-aed9-9acff737a8a0" group-title="S8 TV" , 05:00 14/12 ⚽ Alianza Lima vs Universitario De Deportes (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/alian-deportes-peru.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/35d46f0a-e4f1-4980-82bb-9a4e1f2bfa0f" group-title="S8 TV" , 06:00 14/12 ⚽ Colon de Santa Fe vs Deportivo Madryn (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/colon-deport-argprim/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/35d46f0a-e4f1-4980-82bb-9a4e1f2bfa0f" group-title="S8 TV" , 06:00 14/12 ⚽ Colon de Santa Fe vs Deportivo Madryn (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/colon-deport-argprim.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/083db3d7-9a70-4012-98a2-b6dfc1472694" group-title="S8 TV" , 09:07 14/12 ⚽ Club Deportivo Guadalajara vs Cruz Azul (NGƯỜI SÓI) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/083db3d7-9a70-4012-98a2-b6dfc1472694" group-title="S8 TV" , 🟢 09:07 14/12 ⚽ Club Deportivo Guadalajara vs Cruz Azul (NGƯỜI SÓI) [hls]
 https://hls.lauthaitv.cc/live/guada-cruz-mexliga/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/083db3d7-9a70-4012-98a2-b6dfc1472694" group-title="S8 TV" , 09:07 14/12 ⚽ Club Deportivo Guadalajara vs Cruz Azul (NGƯỜI SÓI) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/083db3d7-9a70-4012-98a2-b6dfc1472694" group-title="S8 TV" , 🟢 09:07 14/12 ⚽ Club Deportivo Guadalajara vs Cruz Azul (NGƯỜI SÓI) [flv]
 https://flv.lauthaitv.cc/live/guada-cruz-mexliga.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8c7761d2-3b28-4cdd-841c-cf37f4fc9930" group-title="S8 TV" , 15:30 14/12 ⚽ PSIM Yogyakarta vs Arema FC (NGƯỜI BẠC) [hls]
+https://hls.lauthaitv.cc/live/psim-arema-idnsup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8c7761d2-3b28-4cdd-841c-cf37f4fc9930" group-title="S8 TV" , 15:30 14/12 ⚽ PSIM Yogyakarta vs Arema FC (NGƯỜI BẠC) [flv]
+https://flv.lauthaitv.cc/live/psim-arema-idnsup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8cd56321-f9b0-4a5f-b5a1-da2df3026f1f" group-title="S8 TV" , 15:30 14/12 ⚽ Persita Tangerang vs Bhayangkara Presisi (NGƯỜI TRÂU) [hls]
+https://hls.lauthaitv.cc/live/persita-bhayang-idnsup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8cd56321-f9b0-4a5f-b5a1-da2df3026f1f" group-title="S8 TV" , 15:30 14/12 ⚽ Persita Tangerang vs Bhayangkara Presisi (NGƯỜI TRÂU) [flv]
+https://flv.lauthaitv.cc/live/persita-bhayang-idnsup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/16df74bf-4e97-403e-bb92-138f1467bcb3" group-title="S8 TV" , 16:00 14/12 ⚽ Yangon United vs Shan United (NGƯỜI THỎ) [hls]
+https://hls.lauthaitv.cc/live/yangon-shan-myapro/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/16df74bf-4e97-403e-bb92-138f1467bcb3" group-title="S8 TV" , 16:00 14/12 ⚽ Yangon United vs Shan United (NGƯỜI THỎ) [flv]
+https://flv.lauthaitv.cc/live/yangon-shan-myapro.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/41024a6a-8563-48af-8c62-891ff482623a" group-title="S8 TV" , 18:00 14/12 ⚽ Obolon Kyiv vs FK Epitsentr Dunayivtsi (NGƯỜI SÓI) [hls]
+https://hls.lauthaitv.cc/live/obolon-epitsen-ukrprem/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/41024a6a-8563-48af-8c62-891ff482623a" group-title="S8 TV" , 18:00 14/12 ⚽ Obolon Kyiv vs FK Epitsentr Dunayivtsi (NGƯỜI SÓI) [flv]
+https://flv.lauthaitv.cc/live/obolon-epitsen-ukrprem.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f0cd1ccf-c7ac-4101-850b-ea1723f6789b" group-title="S8 TV" , 19:00 14/12 ⚽ Persik Kediri vs Persijap Jepara (NGƯỜI BẠC) [hls]
+https://hls.lauthaitv.cc/live/kediri-jepara-idnsup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f0cd1ccf-c7ac-4101-850b-ea1723f6789b" group-title="S8 TV" , 19:00 14/12 ⚽ Persik Kediri vs Persijap Jepara (NGƯỜI BẠC) [flv]
+https://flv.lauthaitv.cc/live/kediri-jepara-idnsup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/4db2b60b-9d62-46c3-9cdd-ba46c1ccfa00" group-title="S8 TV" , 19:00 14/12 ⚽ Persib Bandung vs PSS Sleman (NGƯỜI TRÂU) [hls]
+https://hls.lauthaitv.cc/live/persib-pss-idnsup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/4db2b60b-9d62-46c3-9cdd-ba46c1ccfa00" group-title="S8 TV" , 19:00 14/12 ⚽ Persib Bandung vs PSS Sleman (NGƯỜI TRÂU) [flv]
+https://flv.lauthaitv.cc/live/persib-pss-idnsup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0b50249a-a435-44bb-92c0-4caf61951616" group-title="S8 TV" , 20:00 14/12 ⚽ Sanat-Naft vs Gol Gohar FC (NGƯỜI NẶN) [hls]
+https://hls.lauthaitv.cc/live/sanat-gohar-irnpro/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0b50249a-a435-44bb-92c0-4caf61951616" group-title="S8 TV" , 20:00 14/12 ⚽ Sanat-Naft vs Gol Gohar FC (NGƯỜI NẶN) [flv]
+https://flv.lauthaitv.cc/live/sanat-gohar-irnpro.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c94f128d-fa6b-4e89-bdb8-b32c13e41b01" group-title="S8 TV" , 22:00 14/12 ⚽ Smouha SC vs Zamalek SC (NGƯỜI LỬNG) [hls]
+https://hls.lauthaitv.cc/live/smouha-zamalek-egyprem/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c94f128d-fa6b-4e89-bdb8-b32c13e41b01" group-title="S8 TV" , 22:00 14/12 ⚽ Smouha SC vs Zamalek SC (NGƯỜI LỬNG) [flv]
+https://flv.lauthaitv.cc/live/smouha-zamalek-egyprem.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f46565ce-d485-4ad6-8b8a-5ed6640a33cc" group-title="S8 TV" , 23:00 14/12 ⚽ FC Karpaty Lviv vs Kryvbas (NGƯỜI NẶN) [hls]
+https://hls.lauthaitv.cc/live/lviv-kryv-ukrprem/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f46565ce-d485-4ad6-8b8a-5ed6640a33cc" group-title="S8 TV" , 23:00 14/12 ⚽ FC Karpaty Lviv vs Kryvbas (NGƯỜI NẶN) [flv]
+https://flv.lauthaitv.cc/live/lviv-kryv-ukrprem.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a575a258-075a-480b-96df-9ba6a07f1d1a" group-title="S8 TV" , 23:00 14/12 ⚽ Slavia Sofia vs CSKA Sofia (NGƯỜI CAT) [hls]
+https://hls.lauthaitv.cc/live/slavia-cska-bulcup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a575a258-075a-480b-96df-9ba6a07f1d1a" group-title="S8 TV" , 23:00 14/12 ⚽ Slavia Sofia vs CSKA Sofia (NGƯỜI CAT) [flv]
+https://flv.lauthaitv.cc/live/slavia-cska-bulcup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/18e4e273-ebe5-46aa-9fd9-ecb67b53689d" group-title="S8 TV" , 23:00 14/12 ⚽ Al Sadd vs Al Rayyan (NGƯỜI THỎ) [hls]
+https://hls.lauthaitv.cc/live/sadd-rayyan-qatcup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/18e4e273-ebe5-46aa-9fd9-ecb67b53689d" group-title="S8 TV" , 23:00 14/12 ⚽ Al Sadd vs Al Rayyan (NGƯỜI THỎ) [flv]
+https://flv.lauthaitv.cc/live/sadd-rayyan-qatcup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1cd97071-eb08-4fdb-9c49-8f65c7b0bb78" group-title="S8 TV" , 00:00 15/12 ⚽ AE Kifisias vs OFI Crete FC (NGƯỜI CÁO) [hls]
+https://hls.lauthaitv.cc/live/kifi-ofi-gresup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1cd97071-eb08-4fdb-9c49-8f65c7b0bb78" group-title="S8 TV" , 00:00 15/12 ⚽ AE Kifisias vs OFI Crete FC (NGƯỜI CÁO) [flv]
+https://flv.lauthaitv.cc/live/kifi-ofi-gresup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/71428551-baf6-4318-9edc-f46b13b7f6da" group-title="S8 TV" , 00:00 15/12 ⚽ Gaziantep Futbol Kulübü vs Besiktas JK (NGƯỜI LỬNG) [hls]
+https://hls.lauthaitv.cc/live/gazian-besik-tursup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/71428551-baf6-4318-9edc-f46b13b7f6da" group-title="S8 TV" , 00:00 15/12 ⚽ Gaziantep Futbol Kulübü vs Besiktas JK (NGƯỜI LỬNG) [flv]
+https://flv.lauthaitv.cc/live/gazian-besik-tursup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f597e31d-b818-423f-bda1-ea978696619f" group-title="S8 TV" , 00:30 15/12 ⚽ Atalanta vs Genoa (NGƯỜI RÂM) [hls]
+https://hls.lauthaitv.cc/live/ata-genoa-seriea/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f597e31d-b818-423f-bda1-ea978696619f" group-title="S8 TV" , 00:30 15/12 ⚽ Atalanta vs Genoa (NGƯỜI RÂM) [flv]
+https://flv.lauthaitv.cc/live/ata-genoa-seriea.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/79d9c0fb-a52a-4b8b-9e4b-f6aacfb06602" group-title="S8 TV" , 01:00 15/12 ⚽ Al Ahly FC vs Asyut Petroleum (NGƯỜI NHỆN) [hls]
+https://hls.lauthaitv.cc/live/ahly-asyut-egyprem/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/79d9c0fb-a52a-4b8b-9e4b-f6aacfb06602" group-title="S8 TV" , 01:00 15/12 ⚽ Al Ahly FC vs Asyut Petroleum (NGƯỜI NHỆN) [flv]
+https://flv.lauthaitv.cc/live/ahly-asyut-egyprem.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5292864b-c9c9-4a2e-8fd2-e1ca6757c08b" group-title="S8 TV" , 01:00 15/12 ⚽ FK Teplice vs AC Sparta Praha (NGƯỜI CAT) [hls]
+https://hls.lauthaitv.cc/live/teplic-praha-czechance/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5292864b-c9c9-4a2e-8fd2-e1ca6757c08b" group-title="S8 TV" , 01:00 15/12 ⚽ FK Teplice vs AC Sparta Praha (NGƯỜI CAT) [flv]
+https://flv.lauthaitv.cc/live/teplic-praha-czechance.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/357413be-2907-4271-8e1c-806ad6c542db" group-title="S8 TV" , 02:30 15/12 ⚽ Juventus vs Monza (NGƯỜI CÁO) [hls]
+https://hls.lauthaitv.cc/live/juve-monza-seriea/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/357413be-2907-4271-8e1c-806ad6c542db" group-title="S8 TV" , 02:30 15/12 ⚽ Juventus vs Monza (NGƯỜI CÁO) [flv]
+https://flv.lauthaitv.cc/live/juve-monza-seriea.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a7452da0-6ab9-4da6-8cfb-3f4ac9a8c9b4" group-title="S8 TV" , 03:00 15/12 ⚽ Hull City vs Tottenham Hotspur (NGƯỜI RÂM) [hls]
+https://hls.lauthaitv.cc/live/hul-tot-prem/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a7452da0-6ab9-4da6-8cfb-3f4ac9a8c9b4" group-title="S8 TV" , 03:00 15/12 ⚽ Hull City vs Tottenham Hotspur (NGƯỜI RÂM) [flv]
+https://flv.lauthaitv.cc/live/hul-tot-prem.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b038da03-3220-4337-8a92-05b6fe72afbd" group-title="S8 TV" , 03:00 15/12 ⚽ Espanyol vs RC Celta (NGƯỜI NHỆN) [hls]
+https://hls.lauthaitv.cc/live/espanyol-celta-laliga/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b038da03-3220-4337-8a92-05b6fe72afbd" group-title="S8 TV" , 03:00 15/12 ⚽ Espanyol vs RC Celta (NGƯỜI NHỆN) [flv]
+https://flv.lauthaitv.cc/live/espanyol-celta-laliga.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/93258146-5f67-4747-b4c8-51687f0b6914" group-title="S8 TV" , 03:15 15/12 ⚽ Benfica vs Sporting Braga (NGƯỜI SÓI) [hls]
+https://hls.lauthaitv.cc/live/benfica-braga-ligapor/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/93258146-5f67-4747-b4c8-51687f0b6914" group-title="S8 TV" , 03:15 15/12 ⚽ Benfica vs Sporting Braga (NGƯỜI SÓI) [flv]
+https://flv.lauthaitv.cc/live/benfica-braga-ligapor.flv
 
