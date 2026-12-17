@@ -1,27 +1,21 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e79bf6d5-ae74-480e-b061-800b949e9c02" group-title="S8 TV" , 15:00 17/12 ⚽ Kasem Bundit University FC vs Police Tero (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/kasem-tero-thafc/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e79bf6d5-ae74-480e-b061-800b949e9c02" group-title="S8 TV" , 15:00 17/12 ⚽ Kasem Bundit University FC vs Police Tero (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/kasem-tero-thafc.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c9874fc5-c2fb-4c5c-a706-de56cd42ba83" group-title="S8 TV" , 15:30 17/12 ⚽ Persatuan Makassar vs Garudayaksa FC (NGƯỜI THỎ) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c9874fc5-c2fb-4c5c-a706-de56cd42ba83" group-title="S8 TV" , 🟢 15:30 17/12 ⚽ Persatuan Makassar vs Garudayaksa FC (NGƯỜI THỎ) [hls]
 https://hls.lauthaitv.cc/live/makass-garuda-idnsup/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c9874fc5-c2fb-4c5c-a706-de56cd42ba83" group-title="S8 TV" , 15:30 17/12 ⚽ Persatuan Makassar vs Garudayaksa FC (NGƯỜI THỎ) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c9874fc5-c2fb-4c5c-a706-de56cd42ba83" group-title="S8 TV" , 🟢 15:30 17/12 ⚽ Persatuan Makassar vs Garudayaksa FC (NGƯỜI THỎ) [flv]
 https://flv.lauthaitv.cc/live/makass-garuda-idnsup.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0bc62dcb-9c80-4289-aec5-dec2cbc1512d" group-title="S8 TV" , 17:00 17/12 ⚽ CLB Thanh Hoa vs Hanoi FC (NGƯỜI TRÂU) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0bc62dcb-9c80-4289-aec5-dec2cbc1512d" group-title="S8 TV" , 🟢 17:00 17/12 ⚽ CLB Thanh Hoa vs Hanoi FC (NGƯỜI TRÂU) [hls]
 https://hls.lauthaitv.cc/live/thanhhoa-hnfc-vleague/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0bc62dcb-9c80-4289-aec5-dec2cbc1512d" group-title="S8 TV" , 17:00 17/12 ⚽ CLB Thanh Hoa vs Hanoi FC (NGƯỜI TRÂU) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0bc62dcb-9c80-4289-aec5-dec2cbc1512d" group-title="S8 TV" , 🟢 17:00 17/12 ⚽ CLB Thanh Hoa vs Hanoi FC (NGƯỜI TRÂU) [flv]
 https://flv.lauthaitv.cc/live/thanhhoa-hnfc-vleague.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/2078165b-7c7c-4d43-b075-ec95eeebe962" group-title="S8 TV" , 18:00 17/12 ⚽ Hong Linh Ha Tinh vs Ninh Binh FC (NGƯỜI CÁO) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/2078165b-7c7c-4d43-b075-ec95eeebe962" group-title="S8 TV" , 🟢 18:00 17/12 ⚽ Hong Linh Ha Tinh vs Ninh Binh FC (NGƯỜI CÁO) [hls]
 https://hls.lauthaitv.cc/live/hlht-nbfc-vleague/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/2078165b-7c7c-4d43-b075-ec95eeebe962" group-title="S8 TV" , 18:00 17/12 ⚽ Hong Linh Ha Tinh vs Ninh Binh FC (NGƯỜI CÁO) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/2078165b-7c7c-4d43-b075-ec95eeebe962" group-title="S8 TV" , 🟢 18:00 17/12 ⚽ Hong Linh Ha Tinh vs Ninh Binh FC (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/hlht-nbfc-vleague.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/dc52c364-455c-42c0-906b-59aead8aaacd" group-title="S8 TV" , 18:30 17/12 ⚽ Shan United vs Port FC (NGƯỜI CAT) [hls]
