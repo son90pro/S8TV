@@ -1,33 +1,27 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ac8b242c-d488-4b85-9834-f5f01c2988c6" group-title="S8 TV" , 🟢 09:00 23/12 ⚽ Club America Women vs Monterrey Women (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/cluba-monte-mexligaw/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ac8b242c-d488-4b85-9834-f5f01c2988c6" group-title="S8 TV" , 🟢 09:00 23/12 ⚽ Club America Women vs Monterrey Women (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/cluba-monte-mexligaw.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c2f57aa7-068a-41d2-9b26-27d25750e30b" group-title="S8 TV" , 15:30 23/12 ⚽ Madura United vs Persita Tangerang (NGƯỜI BẠC) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c2f57aa7-068a-41d2-9b26-27d25750e30b" group-title="S8 TV" , 🟢 15:30 23/12 ⚽ Madura United vs Persita Tangerang (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/madura-tanger-idnsup/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c2f57aa7-068a-41d2-9b26-27d25750e30b" group-title="S8 TV" , 15:30 23/12 ⚽ Madura United vs Persita Tangerang (NGƯỜI BẠC) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c2f57aa7-068a-41d2-9b26-27d25750e30b" group-title="S8 TV" , 🟢 15:30 23/12 ⚽ Madura United vs Persita Tangerang (NGƯỜI BẠC) [flv]
 https://flv.lauthaitv.cc/live/madura-tanger-idnsup.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6f13fa62-5cbf-4f07-bc7a-00f3dc7f1040" group-title="S8 TV" , 16:30 23/12 ⚽ Sanfrecce Hiroshima vs Gamba Osaka (NGƯỜI THỎ) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6f13fa62-5cbf-4f07-bc7a-00f3dc7f1040" group-title="S8 TV" , 🟢 16:30 23/12 ⚽ Sanfrecce Hiroshima vs Gamba Osaka (NGƯỜI THỎ) [hls]
 https://hls.lauthaitv.cc/live/sanfre-gamba-jpncup/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6f13fa62-5cbf-4f07-bc7a-00f3dc7f1040" group-title="S8 TV" , 16:30 23/12 ⚽ Sanfrecce Hiroshima vs Gamba Osaka (NGƯỜI THỎ) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6f13fa62-5cbf-4f07-bc7a-00f3dc7f1040" group-title="S8 TV" , 🟢 16:30 23/12 ⚽ Sanfrecce Hiroshima vs Gamba Osaka (NGƯỜI THỎ) [flv]
 https://flv.lauthaitv.cc/live/sanfre-gamba-jpncup.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6bcb9af1-12f6-44b2-a7d9-931caacdc13a" group-title="S8 TV" , 17:00 23/12 ⚽ Yokohama FC vs Yokohama F.Marinos (NGƯỜI KHỈ) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6bcb9af1-12f6-44b2-a7d9-931caacdc13a" group-title="S8 TV" , 🟢 17:00 23/12 ⚽ Yokohama FC vs Yokohama F.Marinos (NGƯỜI KHỈ) [hls]
 https://hls.lauthaitv.cc/live/yokofc-yokoma-jpncup/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6bcb9af1-12f6-44b2-a7d9-931caacdc13a" group-title="S8 TV" , 17:00 23/12 ⚽ Yokohama FC vs Yokohama F.Marinos (NGƯỜI KHỈ) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6bcb9af1-12f6-44b2-a7d9-931caacdc13a" group-title="S8 TV" , 🟢 17:00 23/12 ⚽ Yokohama FC vs Yokohama F.Marinos (NGƯỜI KHỈ) [flv]
 https://flv.lauthaitv.cc/live/yokofc-yokoma-jpncup.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/fd0b1260-9a56-46cf-a67f-f652b337bc84" group-title="S8 TV" , 17:00 23/12 ⚽ Shimizu S-Pulse vs Kashima Antlers (NGƯỜI TRÂU) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/fd0b1260-9a56-46cf-a67f-f652b337bc84" group-title="S8 TV" , 🟢 17:00 23/12 ⚽ Shimizu S-Pulse vs Kashima Antlers (NGƯỜI TRÂU) [hls]
 https://hls.lauthaitv.cc/live/shimi-kashima-jpncup/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/fd0b1260-9a56-46cf-a67f-f652b337bc84" group-title="S8 TV" , 17:00 23/12 ⚽ Shimizu S-Pulse vs Kashima Antlers (NGƯỜI TRÂU) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/fd0b1260-9a56-46cf-a67f-f652b337bc84" group-title="S8 TV" , 🟢 17:00 23/12 ⚽ Shimizu S-Pulse vs Kashima Antlers (NGƯỜI TRÂU) [flv]
 https://flv.lauthaitv.cc/live/shimi-kashima-jpncup.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/027ea95e-3d23-4200-9a9f-1d2b940f35da" group-title="S8 TV" , 18:00 23/12 ⚽ Rasisalai United vs PT Prachuap FC (NGƯỜI BẠC) [hls]
