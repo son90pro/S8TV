@@ -1,15 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/fd9a2b2e-6259-4e39-afc5-3994836a27fe" group-title="S8 TV" , 🟢 03:45 23/12 ⚽ Sporting CP vs Estoril (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/sporting-estoril-ligapor/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/fd9a2b2e-6259-4e39-afc5-3994836a27fe" group-title="S8 TV" , 🟢 03:45 23/12 ⚽ Sporting CP vs Estoril (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/sporting-estoril-ligapor.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ac8b242c-d488-4b85-9834-f5f01c2988c6" group-title="S8 TV" , 09:00 23/12 ⚽ Club America Women vs Monterrey Women (NGƯỜI SÓI) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ac8b242c-d488-4b85-9834-f5f01c2988c6" group-title="S8 TV" , 🟢 09:00 23/12 ⚽ Club America Women vs Monterrey Women (NGƯỜI SÓI) [hls]
 https://hls.lauthaitv.cc/live/cluba-monte-mexligaw/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ac8b242c-d488-4b85-9834-f5f01c2988c6" group-title="S8 TV" , 09:00 23/12 ⚽ Club America Women vs Monterrey Women (NGƯỜI SÓI) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ac8b242c-d488-4b85-9834-f5f01c2988c6" group-title="S8 TV" , 🟢 09:00 23/12 ⚽ Club America Women vs Monterrey Women (NGƯỜI SÓI) [flv]
 https://flv.lauthaitv.cc/live/cluba-monte-mexligaw.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c2f57aa7-068a-41d2-9b26-27d25750e30b" group-title="S8 TV" , 15:30 23/12 ⚽ Madura United vs Persita Tangerang (NGƯỜI BẠC) [hls]
