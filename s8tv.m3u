@@ -1,62 +1,80 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/d428e9a7-f790-45d8-96d1-7b384599db39" group-title="S8 TV" , 🟢 22:00 23/12 ⚽ OFI Crete FC vs Asteras Tripolis F.C (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/ofi-asteras-grecup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/d428e9a7-f790-45d8-96d1-7b384599db39" group-title="S8 TV" , 🟢 22:00 23/12 ⚽ OFI Crete FC vs Asteras Tripolis F.C (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/ofi-asteras-grecup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1cd97071-eb08-4fdb-9c49-8f65c7b0bb78" group-title="S8 TV" , 🟢 22:00 23/12 ⚽ AE Kifisias vs Kalamata F.C (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/kifi-kala-grecup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1cd97071-eb08-4fdb-9c49-8f65c7b0bb78" group-title="S8 TV" , 🟢 22:00 23/12 ⚽ AE Kifisias vs Kalamata F.C (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/kifi-kala-grecup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/570cd231-887d-4ec5-9d5d-1600a924d94c" group-title="S8 TV" , 🟢 22:35 23/12 ⚽ Ajman vs Al Wasl SC (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/ajman-wasl-uaepro/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/570cd231-887d-4ec5-9d5d-1600a924d94c" group-title="S8 TV" , 🟢 22:35 23/12 ⚽ Ajman vs Al Wasl SC (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/ajman-wasl-uaepro.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a89adfad-1928-4a4e-a8b5-5608fb590e4b" group-title="S8 TV" , 🟢 23:00 23/12 ⚽ Al Ahli vs Al Nassr (NGƯỜI KHỈ) [hls]
-https://hls.lauthaitv.cc/live/ahli-nassr-ksasup-khi/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a89adfad-1928-4a4e-a8b5-5608fb590e4b" group-title="S8 TV" , 🟢 23:00 23/12 ⚽ Al Ahli vs Al Nassr (NGƯỜI KHỈ) [flv]
-https://flv.lauthaitv.cc/live/ahli-nassr-ksasup-khi.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/55450520-f44b-4958-ae60-537314446fe4" group-title="S8 TV" , 🟢 23:00 23/12 ⚽ Alanyaspor vs Hekimoglu Trabzon (NGƯỜI CAT) [hls]
-https://hls.lauthaitv.cc/live/alan-hekim-turcup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/55450520-f44b-4958-ae60-537314446fe4" group-title="S8 TV" , 🟢 23:00 23/12 ⚽ Alanyaspor vs Hekimoglu Trabzon (NGƯỜI CAT) [flv]
-https://flv.lauthaitv.cc/live/alan-hekim-turcup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/89043ae9-7189-4e1e-8adc-57273a234a2a" group-title="S8 TV" , 🟢 00:00 24/12 ⚽ PAOK Saloniki vs AEL Larisa (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/paok-ael-grecup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/89043ae9-7189-4e1e-8adc-57273a234a2a" group-title="S8 TV" , 🟢 00:00 24/12 ⚽ PAOK Saloniki vs AEL Larisa (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/paok-ael-grecup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/4b96aa28-1c1d-4211-80ed-28fbc8a0336a" group-title="S8 TV" , 00:30 24/12 ⚽ Galatasaray vs Musspor (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/galata-muss-turcup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/4b96aa28-1c1d-4211-80ed-28fbc8a0336a" group-title="S8 TV" , 00:30 24/12 ⚽ Galatasaray vs Musspor (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/galata-muss-turcup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/697a146e-92f2-42a4-8e9f-94d94eadc590" group-title="S8 TV" , 01:00 24/12 ⚽ Olympiacos Piraeus vs AEK Athens (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/piraeus-aek-gresup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/697a146e-92f2-42a4-8e9f-94d94eadc590" group-title="S8 TV" , 01:00 24/12 ⚽ Olympiacos Piraeus vs AEK Athens (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/piraeus-aek-gresup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a06e328b-41da-4323-aed5-1819b92fed3d" group-title="S8 TV" , 01:00 24/12 ⚽ Zamalek SC vs Tala'ea El Gaish (NGƯỜI CAT) [hls]
-https://hls.lauthaitv.cc/live/zama-tala-egyprem/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a06e328b-41da-4323-aed5-1819b92fed3d" group-title="S8 TV" , 01:00 24/12 ⚽ Zamalek SC vs Tala'ea El Gaish (NGƯỜI CAT) [flv]
-https://flv.lauthaitv.cc/live/zama-tala-egyprem.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/00bd9812-3a23-421c-996a-9b9ed791a75a" group-title="S8 TV" , 03:15 24/12 ⚽ CD Tondela vs Benfica B (NGƯỜI CÁO) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/00bd9812-3a23-421c-996a-9b9ed791a75a" group-title="S8 TV" , 🟢 03:15 24/12 ⚽ CD Tondela vs Benfica B (NGƯỜI CÁO) [hls]
 https://hls.lauthaitv.cc/live/tonde-benf-ligapor2/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/00bd9812-3a23-421c-996a-9b9ed791a75a" group-title="S8 TV" , 03:15 24/12 ⚽ CD Tondela vs Benfica B (NGƯỜI CÁO) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/00bd9812-3a23-421c-996a-9b9ed791a75a" group-title="S8 TV" , 🟢 03:15 24/12 ⚽ CD Tondela vs Benfica B (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/tonde-benf-ligapor2.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/7e32ce13-840c-4eb2-9f81-5d6c989a8e1c" group-title="S8 TV" , 15:30 24/12 ⚽ Borneo FC vs Arema FC (NGƯỜI BẠC) [hls]
+https://hls.lauthaitv.cc/live/borneo-arema-idnsup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/7e32ce13-840c-4eb2-9f81-5d6c989a8e1c" group-title="S8 TV" , 15:30 24/12 ⚽ Borneo FC vs Arema FC (NGƯỜI BẠC) [flv]
+https://flv.lauthaitv.cc/live/borneo-arema-idnsup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/71428551-baf6-4318-9edc-f46b13b7f6da" group-title="S8 TV" , 17:00 24/12 ⚽ Gaziantep Futbol Kulübü vs Balikesirspor (NGƯỜI TRÂU) [hls]
+https://hls.lauthaitv.cc/live/gazi-bali-turcup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/71428551-baf6-4318-9edc-f46b13b7f6da" group-title="S8 TV" , 17:00 24/12 ⚽ Gaziantep Futbol Kulübü vs Balikesirspor (NGƯỜI TRÂU) [flv]
+https://flv.lauthaitv.cc/live/gazi-bali-turcup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/7ca0ee56-fcd7-45cc-81f1-653e8b5772f3" group-title="S8 TV" , 18:00 24/12 ⚽ Pattani vs Chonburi FC (NGƯỜI BẠC) [hls]
+https://hls.lauthaitv.cc/live/patta-chonbu-thait1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/7ca0ee56-fcd7-45cc-81f1-653e8b5772f3" group-title="S8 TV" , 18:00 24/12 ⚽ Pattani vs Chonburi FC (NGƯỜI BẠC) [flv]
+https://flv.lauthaitv.cc/live/patta-chonbu-thait1.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/33277983-e889-4dd8-9fb6-6192a22d741d" group-title="S8 TV" , 19:00 24/12 ⚽ Lamphun Warriors vs Ratchaburi FC (NGƯỜI NẶN) [hls]
+https://hls.lauthaitv.cc/live/lamphun-ratcha-thait1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/33277983-e889-4dd8-9fb6-6192a22d741d" group-title="S8 TV" , 19:00 24/12 ⚽ Lamphun Warriors vs Ratchaburi FC (NGƯỜI NẶN) [flv]
+https://flv.lauthaitv.cc/live/lamphun-ratcha-thait1.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b0aa3f56-2b91-42bf-9ded-6a0c76af9fe4" group-title="S8 TV" , 19:00 24/12 ⚽ Ankara Keciorengucu vs Kocaelispor (NGƯỜI KHỈ) [hls]
+https://hls.lauthaitv.cc/live/kecio-kocae-turcup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b0aa3f56-2b91-42bf-9ded-6a0c76af9fe4" group-title="S8 TV" , 19:00 24/12 ⚽ Ankara Keciorengucu vs Kocaelispor (NGƯỜI KHỈ) [flv]
+https://flv.lauthaitv.cc/live/kecio-kocae-turcup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/07973f62-a9f0-42f6-9853-dcc8411bb014" group-title="S8 TV" , 20:00 24/12 ⚽ Paykan vs Sepahan (NGƯỜI THỎ) [hls]
+https://hls.lauthaitv.cc/live/paykan-sepa-irnpro/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/07973f62-a9f0-42f6-9853-dcc8411bb014" group-title="S8 TV" , 20:00 24/12 ⚽ Paykan vs Sepahan (NGƯỜI THỎ) [flv]
+https://flv.lauthaitv.cc/live/paykan-sepa-irnpro.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f5b7598b-3717-40f9-9dd8-b89b6c5abf85" group-title="S8 TV" , 21:00 24/12 ⚽ Goztepe vs Corum FK (NGƯỜI NHỆN) [hls]
+https://hls.lauthaitv.cc/live/gozte-corum-turcup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f5b7598b-3717-40f9-9dd8-b89b6c5abf85" group-title="S8 TV" , 21:00 24/12 ⚽ Goztepe vs Corum FK (NGƯỜI NHỆN) [flv]
+https://flv.lauthaitv.cc/live/gozte-corum-turcup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a3c24c4c-4240-401e-807b-beeb1c9fd715" group-title="S8 TV" , 22:00 24/12 ⚽ Al Ittihad vs ZED FC (NGƯỜI NẶN) [hls]
+https://hls.lauthaitv.cc/live/itti-zed-egyprem/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a3c24c4c-4240-401e-807b-beeb1c9fd715" group-title="S8 TV" , 22:00 24/12 ⚽ Al Ittihad vs ZED FC (NGƯỜI NẶN) [flv]
+https://flv.lauthaitv.cc/live/itti-zed-egyprem.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9fd73352-592e-4108-ad1d-27227dd46df0" group-title="S8 TV" , 22:35 24/12 ⚽ Al Sharjah vs Al-Ain FC (NGƯỜI SÓI) [hls]
+https://hls.lauthaitv.cc/live/shar-ain-auepro/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9fd73352-592e-4108-ad1d-27227dd46df0" group-title="S8 TV" , 22:35 24/12 ⚽ Al Sharjah vs Al-Ain FC (NGƯỜI SÓI) [flv]
+https://flv.lauthaitv.cc/live/shar-ain-auepro.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9d3c1f17-eeed-469e-8944-1191089b71da" group-title="S8 TV" , 23:00 24/12 ⚽ Trabzonspor vs Sebat Genclikspor (NGƯỜI CAT) [hls]
+https://hls.lauthaitv.cc/live/trab-sepat-turcup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9d3c1f17-eeed-469e-8944-1191089b71da" group-title="S8 TV" , 23:00 24/12 ⚽ Trabzonspor vs Sebat Genclikspor (NGƯỜI CAT) [flv]
+https://flv.lauthaitv.cc/live/trab-sepat-turcup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f0d8fb72-1fa1-4eb5-a2bf-58c89d7dc933" group-title="S8 TV" , 00:30 25/12 ⚽ Besiktas JK vs Eskisehirspor (NGƯỜI LỬNG) [hls]
+https://hls.lauthaitv.cc/live/besik-eski-turcup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f0d8fb72-1fa1-4eb5-a2bf-58c89d7dc933" group-title="S8 TV" , 00:30 25/12 ⚽ Besiktas JK vs Eskisehirspor (NGƯỜI LỬNG) [flv]
+https://flv.lauthaitv.cc/live/besik-eski-turcup.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/4e545aea-efc2-4262-b635-b573b107907c" group-title="S8 TV" , 01:00 25/12 ⚽ Ceramica Cleopatra FC vs Al Ahly FC (NGƯỜI CÁO) [hls]
+https://hls.lauthaitv.cc/live/ceramica-ahly-egyprem/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/4e545aea-efc2-4262-b635-b573b107907c" group-title="S8 TV" , 01:00 25/12 ⚽ Ceramica Cleopatra FC vs Al Ahly FC (NGƯỜI CÁO) [flv]
+https://flv.lauthaitv.cc/live/ceramica-ahly-egyprem.flv
 
