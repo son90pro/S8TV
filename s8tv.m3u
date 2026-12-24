@@ -1,11 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/00bd9812-3a23-421c-996a-9b9ed791a75a" group-title="S8 TV" , 🟢 03:15 24/12 ⚽ CD Tondela vs Benfica B (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/tonde-benf-ligapor2/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/00bd9812-3a23-421c-996a-9b9ed791a75a" group-title="S8 TV" , 🟢 03:15 24/12 ⚽ CD Tondela vs Benfica B (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/tonde-benf-ligapor2.flv
-
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/7e32ce13-840c-4eb2-9f81-5d6c989a8e1c" group-title="S8 TV" , 15:30 24/12 ⚽ Borneo FC vs Arema FC (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/borneo-arema-idnsup/index.m3u8
 
