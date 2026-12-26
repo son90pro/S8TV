@@ -1,11 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8886d6ef-7c4f-4d72-b134-47f658273e14" group-title="S8 TV" , 12:00 26/12 ⚽ Port FC vs Uthai Thani Forest (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/port-uthai-thait1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8886d6ef-7c4f-4d72-b134-47f658273e14" group-title="S8 TV" , 12:00 26/12 ⚽ Port FC vs Uthai Thani Forest (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/port-uthai-thait1.flv
-
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/232029de-54c1-4acf-884b-98c58827f9c3" group-title="S8 TV" , 15:30 26/12 ⚽ Java United vs Dewa United FC (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/jeva-dewa-idnsup/index.m3u8
 
@@ -29,6 +23,12 @@ https://hls.lauthaitv.cc/live/buriram-bangkok-thait1/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/96aaa0db-de61-4332-a70c-b9de8c1ba7da" group-title="S8 TV" , 18:00 26/12 ⚽ Buriram United vs Bangkok United FC (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/buriram-bangkok-thait1.flv
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8886d6ef-7c4f-4d72-b134-47f658273e14" group-title="S8 TV" , 18:00 26/12 ⚽ Port FC vs Uthai Thani Forest (NGƯỜI THỎ) [hls]
+https://hls.lauthaitv.cc/live/port-uthai-thait1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8886d6ef-7c4f-4d72-b134-47f658273e14" group-title="S8 TV" , 18:00 26/12 ⚽ Port FC vs Uthai Thani Forest (NGƯỜI THỎ) [flv]
+https://flv.lauthaitv.cc/live/port-uthai-thait1.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b9a0af33-5166-4689-aac6-8d4047b80368" group-title="S8 TV" , 19:00 26/12 ⚽ PSS Sleman vs Persija Jakarta (NGƯỜI SÓI) [hls]
 https://hls.lauthaitv.cc/live/pss-persa-idnsup/index.m3u8
