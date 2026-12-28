@@ -1,9 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/214f191b-776c-45f3-9d91-5fc0846e3e7e" group-title="S8 TV" , 13:00 28/12 ⚽ Western Sydney Wanderers Women vs Canberra United Women (NGƯỜI BẠC) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/214f191b-776c-45f3-9d91-5fc0846e3e7e" group-title="S8 TV" , 🟢 13:00 28/12 ⚽ Western Sydney Wanderers Women vs Canberra United Women (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/wsw-canbe-ausw/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/214f191b-776c-45f3-9d91-5fc0846e3e7e" group-title="S8 TV" , 13:00 28/12 ⚽ Western Sydney Wanderers Women vs Canberra United Women (NGƯỜI BẠC) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/214f191b-776c-45f3-9d91-5fc0846e3e7e" group-title="S8 TV" , 🟢 13:00 28/12 ⚽ Western Sydney Wanderers Women vs Canberra United Women (NGƯỜI BẠC) [flv]
 https://flv.lauthaitv.cc/live/wsw-canbe-ausw.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/43cda94f-4931-48be-a7f6-1a13160fda49" group-title="S8 TV" , 15:00 28/12 ⚽ Sydney FC vs Macarthur FC (NGƯỜI TRÂU) [hls]
