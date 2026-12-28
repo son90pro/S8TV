@@ -1,11 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/db1111dc-5183-4114-883a-7cd4a5b2189c" group-title="S8 TV" , 🟢 02:00 28/12 ⚽ Crystal Palace vs Arsenal (NGƯỜI KHỈ) [hls]
-https://hls.lauthaitv.cc/live/cry-ars-prem/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/db1111dc-5183-4114-883a-7cd4a5b2189c" group-title="S8 TV" , 🟢 02:00 28/12 ⚽ Crystal Palace vs Arsenal (NGƯỜI KHỈ) [flv]
-https://flv.lauthaitv.cc/live/cry-ars-prem.flv
-
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/214f191b-776c-45f3-9d91-5fc0846e3e7e" group-title="S8 TV" , 13:00 28/12 ⚽ Western Sydney Wanderers Women vs Canberra United Women (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/wsw-canbe-ausw/index.m3u8
 
