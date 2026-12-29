@@ -1,9 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/df6e2e3f-6db1-4cc7-b6a7-894c3f476010" group-title="S8 TV" , 15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (NGƯỜI NẶN) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/df6e2e3f-6db1-4cc7-b6a7-894c3f476010" group-title="S8 TV" , 🟢 15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (NGƯỜI NẶN) [hls]
 https://hls.lauthaitv.cc/live/melb-well-aleague/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/df6e2e3f-6db1-4cc7-b6a7-894c3f476010" group-title="S8 TV" , 15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (NGƯỜI NẶN) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/df6e2e3f-6db1-4cc7-b6a7-894c3f476010" group-title="S8 TV" , 🟢 15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (NGƯỜI NẶN) [flv]
 https://flv.lauthaitv.cc/live/melb-well-aleague.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e47794db-88de-41a4-823d-276554141d73" group-title="S8 TV" , 19:00 29/12 ⚽ Kheybar Khorramabad vs Esteghlal Tehran (NGƯỜI BẠC) [hls]
