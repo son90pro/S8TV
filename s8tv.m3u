@@ -1,39 +1,21 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/df6e2e3f-6db1-4cc7-b6a7-894c3f476010" group-title="S8 TV" , 🟢 15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/melb-well-aleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/df6e2e3f-6db1-4cc7-b6a7-894c3f476010" group-title="S8 TV" , 🟢 15:45 29/12 ⚽ Melbourne Victory vs Wellington Phoenix (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/melb-well-aleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e47794db-88de-41a4-823d-276554141d73" group-title="S8 TV" , 19:00 29/12 ⚽ Kheybar Khorramabad vs Esteghlal Tehran (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/khey-este-irnpro/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/e47794db-88de-41a4-823d-276554141d73" group-title="S8 TV" , 19:00 29/12 ⚽ Kheybar Khorramabad vs Esteghlal Tehran (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/khey-este-irnpro.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9fd73352-592e-4108-ad1d-27227dd46df0" group-title="S8 TV" , 19:55 29/12 ⚽ Al Sharjah vs Al Nasr Dubai (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/shar-nasr-uaepro/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9fd73352-592e-4108-ad1d-27227dd46df0" group-title="S8 TV" , 19:55 29/12 ⚽ Al Sharjah vs Al Nasr Dubai (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/shar-nasr-uaepro.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/83530051-cb42-4e4f-a356-841926a11b38" group-title="S8 TV" , 22:00 29/12 ⚽ Al Talaba vs Mosul FC (NGƯỜI TRÂU) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/83530051-cb42-4e4f-a356-841926a11b38" group-title="S8 TV" , 🟢 22:00 29/12 ⚽ Al Talaba vs Mosul FC (NGƯỜI TRÂU) [hls]
 https://hls.lauthaitv.cc/live/talaba-mosul-irq/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/83530051-cb42-4e4f-a356-841926a11b38" group-title="S8 TV" , 22:00 29/12 ⚽ Al Talaba vs Mosul FC (NGƯỜI TRÂU) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/83530051-cb42-4e4f-a356-841926a11b38" group-title="S8 TV" , 🟢 22:00 29/12 ⚽ Al Talaba vs Mosul FC (NGƯỜI TRÂU) [flv]
 https://flv.lauthaitv.cc/live/talaba-mosul-irq.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/84d1fd32-7931-4c5b-bd81-02bf7049da4e" group-title="S8 TV" , 22:00 29/12 ⚽ Tala'ea El Gaish vs Ceramica Cleopatra FC (NGƯỜI BẠC) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/84d1fd32-7931-4c5b-bd81-02bf7049da4e" group-title="S8 TV" , 🟢 22:00 29/12 ⚽ Tala'ea El Gaish vs Ceramica Cleopatra FC (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/tala-cerami-egyprem/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/84d1fd32-7931-4c5b-bd81-02bf7049da4e" group-title="S8 TV" , 22:00 29/12 ⚽ Tala'ea El Gaish vs Ceramica Cleopatra FC (NGƯỜI BẠC) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/84d1fd32-7931-4c5b-bd81-02bf7049da4e" group-title="S8 TV" , 🟢 22:00 29/12 ⚽ Tala'ea El Gaish vs Ceramica Cleopatra FC (NGƯỜI BẠC) [flv]
 https://flv.lauthaitv.cc/live/tala-cerami-egyprem.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/274575e8-9a05-4ec3-8fca-9a1fa2d16a59" group-title="S8 TV" , 22:45 29/12 ⚽ Al Ain FC vs Ajman (NGƯỜI CAT) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/274575e8-9a05-4ec3-8fca-9a1fa2d16a59" group-title="S8 TV" , 🟢 22:45 29/12 ⚽ Al Ain FC vs Ajman (NGƯỜI CAT) [hls]
 https://hls.lauthaitv.cc/live/ain-ajman-auepro/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/274575e8-9a05-4ec3-8fca-9a1fa2d16a59" group-title="S8 TV" , 22:45 29/12 ⚽ Al Ain FC vs Ajman (NGƯỜI CAT) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/274575e8-9a05-4ec3-8fca-9a1fa2d16a59" group-title="S8 TV" , 🟢 22:45 29/12 ⚽ Al Ain FC vs Ajman (NGƯỜI CAT) [flv]
 https://flv.lauthaitv.cc/live/ain-ajman-auepro.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8e5849eb-8553-47ea-9e1a-263a6c7aa800" group-title="S8 TV" , 01:00 30/12 ⚽ Wrexham vs Blackburn Rovers (NGƯỜI NHỆN) [hls]
