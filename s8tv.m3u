@@ -1,57 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f34027bb-50b7-49f7-afda-df01657cc449" group-title="S8 TV" , 🟢 18:00 30/12 ⚽ Chiangrai United vs Port FC (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/chiang-port-thait1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f34027bb-50b7-49f7-afda-df01657cc449" group-title="S8 TV" , 🟢 18:00 30/12 ⚽ Chiangrai United vs Port FC (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/chiang-port-thait1.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/96aaa0db-de61-4332-a70c-b9de8c1ba7da" group-title="S8 TV" , 🟢 18:00 30/12 ⚽ Buriram United vs BG Pathum United (NGƯỜI LỬNG) [hls]
-https://hls.lauthaitv.cc/live/buri-pathum-thait1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/96aaa0db-de61-4332-a70c-b9de8c1ba7da" group-title="S8 TV" , 🟢 18:00 30/12 ⚽ Buriram United vs BG Pathum United (NGƯỜI LỬNG) [flv]
-https://flv.lauthaitv.cc/live/buri-pathum-thait1.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b984cf0d-bf64-41c6-8464-bb923f00b13f" group-title="S8 TV" , 19:15 30/12 ⚽ Kuching City FC vs Penang FC (NGƯỜI KHỈ) [hls]
-https://hls.lauthaitv.cc/live/kuching-penang-massup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b984cf0d-bf64-41c6-8464-bb923f00b13f" group-title="S8 TV" , 19:15 30/12 ⚽ Kuching City FC vs Penang FC (NGƯỜI KHỈ) [flv]
-https://flv.lauthaitv.cc/live/kuching-penang-massup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6632daa0-788b-4421-ae5d-ab64247f5073" group-title="S8 TV" , 19:55 30/12 ⚽ Shabab Al Ahli vs Ittihad Kalba FC (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/shabab-itti-uaepro/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6632daa0-788b-4421-ae5d-ab64247f5073" group-title="S8 TV" , 19:55 30/12 ⚽ Shabab Al Ahli vs Ittihad Kalba FC (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/shabab-itti-uaepro.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/396940ff-72d9-4bc6-820b-0e7f97fab229" group-title="S8 TV" , 20:30 30/12 ⚽ Al-Naft SC vs Al Zawraa (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/naft-zawraa-irq/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/396940ff-72d9-4bc6-820b-0e7f97fab229" group-title="S8 TV" , 20:30 30/12 ⚽ Al-Naft SC vs Al Zawraa (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/naft-zawraa-irq.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5d41154f-edbf-4910-b510-59c3901038e8" group-title="S8 TV" , 22:45 30/12 ⚽ Al-Jazira(UAE) vs Baniyas Club (NGƯỜI CAT) [hls]
-https://hls.lauthaitv.cc/live/jazira-bani-uaepro/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5d41154f-edbf-4910-b510-59c3901038e8" group-title="S8 TV" , 22:45 30/12 ⚽ Al-Jazira(UAE) vs Baniyas Club (NGƯỜI CAT) [flv]
-https://flv.lauthaitv.cc/live/jazira-bani-uaepro.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c6143e71-f54a-4fdd-b6a9-f3644106c9d0" group-title="S8 TV" , 23:00 30/12 ⚽ Al Quwa Al Jawiya vs Al Jolan SC (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/quwa-jolan-irq/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c6143e71-f54a-4fdd-b6a9-f3644106c9d0" group-title="S8 TV" , 23:00 30/12 ⚽ Al Quwa Al Jawiya vs Al Jolan SC (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/quwa-jolan-irq.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cc8e66dc-11ed-4b16-8d46-e72247cc524c" group-title="S8 TV" , 23:00 30/12 ⚽ Wydad Temara vs Raja Club Athletic (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/wydad-raja-botalo/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/cc8e66dc-11ed-4b16-8d46-e72247cc524c" group-title="S8 TV" , 23:00 30/12 ⚽ Wydad Temara vs Raja Club Athletic (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/wydad-raja-botalo.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0cbc4929-87d9-4ed0-bb33-7660cc3a942f" group-title="S8 TV" , 01:00 31/12 ⚽ Feirense vs CD Tondela (NGƯỜI CÁO) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0cbc4929-87d9-4ed0-bb33-7660cc3a942f" group-title="S8 TV" , 🟢 01:00 31/12 ⚽ Feirense vs CD Tondela (NGƯỜI CÁO) [hls]
 https://hls.lauthaitv.cc/live/feire-tondela-ligapor2/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0cbc4929-87d9-4ed0-bb33-7660cc3a942f" group-title="S8 TV" , 01:00 31/12 ⚽ Feirense vs CD Tondela (NGƯỜI CÁO) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/0cbc4929-87d9-4ed0-bb33-7660cc3a942f" group-title="S8 TV" , 🟢 01:00 31/12 ⚽ Feirense vs CD Tondela (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/feire-tondela-ligapor2.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ef4acf46-78e4-45ad-aaf6-746547441c62" group-title="S8 TV" , 02:30 31/12 ⚽ Coventry City vs Brentford (NGƯỜI NẶN) [hls]
