@@ -1,33 +1,15 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/56fd66bc-5edb-4e56-a2d8-1d2eb15818c6" group-title="S8 TV" , 12:50 30/12 ⚽ Brisbane Roar Women vs Perth Glory Women (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/brisbanew-perthw-ausw/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/56fd66bc-5edb-4e56-a2d8-1d2eb15818c6" group-title="S8 TV" , 12:50 30/12 ⚽ Brisbane Roar Women vs Perth Glory Women (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/brisbanew-perthw-ausw.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5a4a98c9-f517-4821-adf8-0c50d5affa3b" group-title="S8 TV" , 15:00 30/12 ⚽ Ayutthaya United vs Ratchaburi FC (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/ayut-ratcha-thalc/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5a4a98c9-f517-4821-adf8-0c50d5affa3b" group-title="S8 TV" , 15:00 30/12 ⚽ Ayutthaya United vs Ratchaburi FC (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/ayut-ratcha-thalc.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/728a3b2a-ca5a-4262-b0ea-9cc9faa915dc" group-title="S8 TV" , 15:40 30/12 ⚽ Brisbane Roar vs Perth Glory (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/brisbane-perth-aleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/728a3b2a-ca5a-4262-b0ea-9cc9faa915dc" group-title="S8 TV" , 15:40 30/12 ⚽ Brisbane Roar vs Perth Glory (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/brisbane-perth-aleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f34027bb-50b7-49f7-afda-df01657cc449" group-title="S8 TV" , 18:00 30/12 ⚽ Chiangrai United vs Port FC (NGƯỜI TRÂU) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f34027bb-50b7-49f7-afda-df01657cc449" group-title="S8 TV" , 🟢 18:00 30/12 ⚽ Chiangrai United vs Port FC (NGƯỜI TRÂU) [hls]
 https://hls.lauthaitv.cc/live/chiang-port-thait1/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f34027bb-50b7-49f7-afda-df01657cc449" group-title="S8 TV" , 18:00 30/12 ⚽ Chiangrai United vs Port FC (NGƯỜI TRÂU) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f34027bb-50b7-49f7-afda-df01657cc449" group-title="S8 TV" , 🟢 18:00 30/12 ⚽ Chiangrai United vs Port FC (NGƯỜI TRÂU) [flv]
 https://flv.lauthaitv.cc/live/chiang-port-thait1.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/96aaa0db-de61-4332-a70c-b9de8c1ba7da" group-title="S8 TV" , 18:00 30/12 ⚽ Buriram United vs BG Pathum United (NGƯỜI LỬNG) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/96aaa0db-de61-4332-a70c-b9de8c1ba7da" group-title="S8 TV" , 🟢 18:00 30/12 ⚽ Buriram United vs BG Pathum United (NGƯỜI LỬNG) [hls]
 https://hls.lauthaitv.cc/live/buri-pathum-thait1/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/96aaa0db-de61-4332-a70c-b9de8c1ba7da" group-title="S8 TV" , 18:00 30/12 ⚽ Buriram United vs BG Pathum United (NGƯỜI LỬNG) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/96aaa0db-de61-4332-a70c-b9de8c1ba7da" group-title="S8 TV" , 🟢 18:00 30/12 ⚽ Buriram United vs BG Pathum United (NGƯỜI LỬNG) [flv]
 https://flv.lauthaitv.cc/live/buri-pathum-thait1.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b984cf0d-bf64-41c6-8464-bb923f00b13f" group-title="S8 TV" , 19:15 30/12 ⚽ Kuching City FC vs Penang FC (NGƯỜI KHỈ) [hls]
