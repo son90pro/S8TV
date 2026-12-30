@@ -1,11 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/93258146-5f67-4747-b4c8-51687f0b6914" group-title="S8 TV" , 🟢 03:45 30/12 ⚽ Benfica vs Sporting CP (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/benfica-sporting-ligapor/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/93258146-5f67-4747-b4c8-51687f0b6914" group-title="S8 TV" , 🟢 03:45 30/12 ⚽ Benfica vs Sporting CP (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/benfica-sporting-ligapor.flv
-
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/56fd66bc-5edb-4e56-a2d8-1d2eb15818c6" group-title="S8 TV" , 12:50 30/12 ⚽ Brisbane Roar Women vs Perth Glory Women (NGƯỜI BẠC) [hls]
 https://hls.lauthaitv.cc/live/brisbanew-perthw-ausw/index.m3u8
 
