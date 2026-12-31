@@ -1,45 +1,21 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9ffdd819-9d30-4d7c-a305-5c340883df3e" group-title="S8 TV" , 🟢 12:15 31/12 ⚽ Central Coast Mariners Women vs Melbourne City Women (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/centralw-melbw-ausw/index.m3u8
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a06e328b-41da-4323-aed5-1819b92fed3d" group-title="S8 TV" , 🟢 20:00 31/12 ⚽ Zamalek SC vs Enppi (NGƯỜI SÓI) [hls]
+https://hls.lauthaitv.cc/live/zama-enppi-egylc/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9ffdd819-9d30-4d7c-a305-5c340883df3e" group-title="S8 TV" , 🟢 12:15 31/12 ⚽ Central Coast Mariners Women vs Melbourne City Women (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/centralw-melbw-ausw.flv
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/a06e328b-41da-4323-aed5-1819b92fed3d" group-title="S8 TV" , 🟢 20:00 31/12 ⚽ Zamalek SC vs Enppi (NGƯỜI SÓI) [flv]
+https://flv.lauthaitv.cc/live/zama-enppi-egylc.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9ffdd819-9d30-4d7c-a305-5c340883df3e" group-title="S8 TV" , 15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/central-melb-aleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/9ffdd819-9d30-4d7c-a305-5c340883df3e" group-title="S8 TV" , 15:00 31/12 ⚽ Central Coast Mariners vs Melbourne City (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/central-melb-aleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/3c547ada-28b2-499b-8570-cc7df9ec8bc8" group-title="S8 TV" , 18:00 31/12 ⚽ Felgueiras vs CF Estrela Amadora SAD (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/felg-estr-porcup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/3c547ada-28b2-499b-8570-cc7df9ec8bc8" group-title="S8 TV" , 18:00 31/12 ⚽ Felgueiras vs CF Estrela Amadora SAD (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/felg-estr-porcup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/3bb0362b-e5f1-4eb8-91a9-d651d4409def" group-title="S8 TV" , 18:15 31/12 ⚽ Al Karkh SC vs Zakho SC (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/karkh-zakho-irq/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/3bb0362b-e5f1-4eb8-91a9-d651d4409def" group-title="S8 TV" , 18:15 31/12 ⚽ Al Karkh SC vs Zakho SC (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/karkh-zakho-irq.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1c23b06d-5ee1-4dab-82ca-85ea389fc193" group-title="S8 TV" , 18:15 31/12 ⚽ Duhok SC vs Al Kahraba Club (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/duhok-kahraba-irq/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/1c23b06d-5ee1-4dab-82ca-85ea389fc193" group-title="S8 TV" , 18:15 31/12 ⚽ Duhok SC vs Al Kahraba Club (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/duhok-kahraba-irq.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/770c38af-820f-4200-9a13-ef554312bb3e" group-title="S8 TV" , 20:10 31/12 ⚽ Al Ettifaq FC vs Al Fayha (NGƯỜI CAT) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/770c38af-820f-4200-9a13-ef554312bb3e" group-title="S8 TV" , 🟢 20:10 31/12 ⚽ Al Ettifaq FC vs Al Fayha (NGƯỜI CÁO) [hls]
 https://hls.lauthaitv.cc/live/ettif-fayha-ksapro/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/770c38af-820f-4200-9a13-ef554312bb3e" group-title="S8 TV" , 20:10 31/12 ⚽ Al Ettifaq FC vs Al Fayha (NGƯỜI CAT) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/770c38af-820f-4200-9a13-ef554312bb3e" group-title="S8 TV" , 🟢 20:10 31/12 ⚽ Al Ettifaq FC vs Al Fayha (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/ettif-fayha-ksapro.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f14605f8-00ab-43a8-8cc2-1e5b9eb0e087" group-title="S8 TV" , 22:10 31/12 ⚽ Al Kholood vs Al Hazem (NGƯỜI LỬNG) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f14605f8-00ab-43a8-8cc2-1e5b9eb0e087" group-title="S8 TV" , 🟢 22:10 31/12 ⚽ Al Kholood vs Al Hazem (NGƯỜI KHỈ) [hls]
 https://hls.lauthaitv.cc/live/kho-hazem-ksapro/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f14605f8-00ab-43a8-8cc2-1e5b9eb0e087" group-title="S8 TV" , 22:10 31/12 ⚽ Al Kholood vs Al Hazem (NGƯỜI LỬNG) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f14605f8-00ab-43a8-8cc2-1e5b9eb0e087" group-title="S8 TV" , 🟢 22:10 31/12 ⚽ Al Kholood vs Al Hazem (NGƯỜI KHỈ) [flv]
 https://flv.lauthaitv.cc/live/kho-hazem-ksapro.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8185f048-e490-4241-a728-43b2884814e1" group-title="S8 TV" , 23:00 31/12 ⚽ Naft Missan vs Karbala (NGƯỜI CÁO) [hls]
@@ -48,9 +24,9 @@ https://hls.lauthaitv.cc/live/naft-karba-iraq/index.m3u8
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8185f048-e490-4241-a728-43b2884814e1" group-title="S8 TV" , 23:00 31/12 ⚽ Naft Missan vs Karbala (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/naft-karba-iraq.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5a1ede96-098b-40db-96d3-c24f5ecbe50b" group-title="S8 TV" , 00:00 01/01 ⚽ Al Ittihad Club vs Al Taawoun (NGƯỜI KHỈ) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5a1ede96-098b-40db-96d3-c24f5ecbe50b" group-title="S8 TV" , 00:00 01/01 ⚽ Al Ittihad Club vs Al Taawoun (NGƯỜI LỬNG) [hls]
 https://hls.lauthaitv.cc/live/itti-taaw-ksapro/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5a1ede96-098b-40db-96d3-c24f5ecbe50b" group-title="S8 TV" , 00:00 01/01 ⚽ Al Ittihad Club vs Al Taawoun (NGƯỜI KHỈ) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5a1ede96-098b-40db-96d3-c24f5ecbe50b" group-title="S8 TV" , 00:00 01/01 ⚽ Al Ittihad Club vs Al Taawoun (NGƯỜI LỬNG) [flv]
 https://flv.lauthaitv.cc/live/itti-taaw-ksapro.flv
 
