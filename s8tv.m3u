@@ -1,27 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/93bdd5f3-c815-4ee8-83bc-3384b02812c5" group-title="S8 TV" , 11:00 01/01 ⚽ Auckland FC vs Adelaide United (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/auck-adelai-aleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/93bdd5f3-c815-4ee8-83bc-3384b02812c5" group-title="S8 TV" , 11:00 01/01 ⚽ Auckland FC vs Adelaide United (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/auck-adelai-aleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c9f42855-6fcb-4490-bb33-5cad597d55e0" group-title="S8 TV" , 11:45 01/01 ⚽ Kashima Antlers vs Gamba Osaka (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/kashima-gamba-jpncup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/c9f42855-6fcb-4490-bb33-5cad597d55e0" group-title="S8 TV" , 11:45 01/01 ⚽ Kashima Antlers vs Gamba Osaka (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/kashima-gamba-jpncup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6787a688-4e06-4e5a-bea9-bcd89db1bc5d" group-title="S8 TV" , 13:00 01/01 ⚽ Newcastle Jets Women vs Wellington Phoenix Women (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/neww-wellw-ausw/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/6787a688-4e06-4e5a-bea9-bcd89db1bc5d" group-title="S8 TV" , 13:00 01/01 ⚽ Newcastle Jets Women vs Wellington Phoenix Women (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/neww-wellw-ausw.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b140d42f-ac35-4751-b8f6-3b8db1a42b5f" group-title="S8 TV" , 15:00 01/01 ⚽ Western Sydney Wandereres vs Macarthur FC (NGƯỜI NHỆN) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b140d42f-ac35-4751-b8f6-3b8db1a42b5f" group-title="S8 TV" , 🟢 15:00 01/01 ⚽ Western Sydney Wandereres vs Macarthur FC (NGƯỜI NHỆN) [hls]
 https://hls.lauthaitv.cc/live/west-maca-aleague/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b140d42f-ac35-4751-b8f6-3b8db1a42b5f" group-title="S8 TV" , 15:00 01/01 ⚽ Western Sydney Wandereres vs Macarthur FC (NGƯỜI NHỆN) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b140d42f-ac35-4751-b8f6-3b8db1a42b5f" group-title="S8 TV" , 🟢 15:00 01/01 ⚽ Western Sydney Wandereres vs Macarthur FC (NGƯỜI NHỆN) [flv]
 https://flv.lauthaitv.cc/live/west-maca-aleague.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/48bbd915-0b12-4bd7-94f2-f5adb894bd0d" group-title="S8 TV" , 19:50 01/01 ⚽ Abha vs Al Fateh (NGƯỜI CÁO) [hls]
