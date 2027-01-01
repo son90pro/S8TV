@@ -1,63 +1,15 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b140d42f-ac35-4751-b8f6-3b8db1a42b5f" group-title="S8 TV" , 🟢 15:00 01/01 ⚽ Western Sydney Wandereres vs Macarthur FC (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/west-maca-aleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/b140d42f-ac35-4751-b8f6-3b8db1a42b5f" group-title="S8 TV" , 🟢 15:00 01/01 ⚽ Western Sydney Wandereres vs Macarthur FC (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/west-maca-aleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/48bbd915-0b12-4bd7-94f2-f5adb894bd0d" group-title="S8 TV" , 19:50 01/01 ⚽ Abha vs Al Fateh (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/abha-fateh-ksapro/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/48bbd915-0b12-4bd7-94f2-f5adb894bd0d" group-title="S8 TV" , 19:50 01/01 ⚽ Abha vs Al Fateh (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/abha-fateh-ksapro.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ff8a627f-06a9-4cbb-bdad-bdd51fb50c3f" group-title="S8 TV" , 20:15 01/01 ⚽ Muaither SC vs Al Mesaimeer Club (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/muai-mesai-qartcup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ff8a627f-06a9-4cbb-bdad-bdd51fb50c3f" group-title="S8 TV" , 20:15 01/01 ⚽ Muaither SC vs Al Mesaimeer Club (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/muai-mesai-qartcup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/64ed6ac4-7178-4d9b-823f-56e5790561c6" group-title="S8 TV" , 21:00 01/01 ⚽ NEOM Sports Club vs Al Ahli (NGƯỜI KHỈ) [hls]
-https://hls.lauthaitv.cc/live/neom-ahli-ksapro/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/64ed6ac4-7178-4d9b-823f-56e5790561c6" group-title="S8 TV" , 21:00 01/01 ⚽ NEOM Sports Club vs Al Ahli (NGƯỜI KHỈ) [flv]
-https://flv.lauthaitv.cc/live/neom-ahli-ksapro.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ab6868bc-7465-4822-bfbf-061fcce1f5e4" group-title="S8 TV" , 22:00 01/01 ⚽ Bristol City vs West Ham United (NGƯỜI CÁO) [hls]
-https://hls.lauthaitv.cc/live/bristol-west-eflchamp/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/ab6868bc-7465-4822-bfbf-061fcce1f5e4" group-title="S8 TV" , 22:00 01/01 ⚽ Bristol City vs West Ham United (NGƯỜI CÁO) [flv]
-https://flv.lauthaitv.cc/live/bristol-west-eflchamp.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bcc443ff-c021-475b-b393-6a8d3d64dd93" group-title="S8 TV" , 22:00 01/01 ⚽ West Bromwich Albion vs Stoke City (NGƯỜI NHỆN) [hls]
-https://hls.lauthaitv.cc/live/westbrom-stoke-eflchamp/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/bcc443ff-c021-475b-b393-6a8d3d64dd93" group-title="S8 TV" , 22:00 01/01 ⚽ West Bromwich Albion vs Stoke City (NGƯỜI NHỆN) [flv]
-https://flv.lauthaitv.cc/live/westbrom-stoke-eflchamp.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8e5849eb-8553-47ea-9e1a-263a6c7aa800" group-title="S8 TV" , 22:00 01/01 ⚽ Wrexham vs Bolton Wanderers (NGƯỜI SÓI) [hls]
-https://hls.lauthaitv.cc/live/wrex-bolton-eflchamp/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8e5849eb-8553-47ea-9e1a-263a6c7aa800" group-title="S8 TV" , 22:00 01/01 ⚽ Wrexham vs Bolton Wanderers (NGƯỜI SÓI) [flv]
-https://flv.lauthaitv.cc/live/wrex-bolton-eflchamp.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/305e1032-43c1-49a4-bdc2-0ba349909d0b" group-title="S8 TV" , 23:00 01/01 ⚽ Al Kharaitiyat vs Al Waab SC (NGƯỜI NẶN) [hls]
-https://hls.lauthaitv.cc/live/kharai-waab-qatcup/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/305e1032-43c1-49a4-bdc2-0ba349909d0b" group-title="S8 TV" , 23:00 01/01 ⚽ Al Kharaitiyat vs Al Waab SC (NGƯỜI NẶN) [flv]
-https://flv.lauthaitv.cc/live/kharai-waab-qatcup.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/566fc276-4491-43cf-b28d-796f78580e1a" group-title="S8 TV" , 23:30 01/01 ⚽ Al Nassr vs Al Hilal (NGƯỜI KHỈ) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/566fc276-4491-43cf-b28d-796f78580e1a" group-title="S8 TV" , 🟢 23:30 01/01 ⚽ Al Nassr vs Al Hilal (NGƯỜI KHỈ) [hls]
 https://hls.lauthaitv.cc/live/nassr-hilal-ksapro-khi/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/566fc276-4491-43cf-b28d-796f78580e1a" group-title="S8 TV" , 23:30 01/01 ⚽ Al Nassr vs Al Hilal (NGƯỜI KHỈ) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/566fc276-4491-43cf-b28d-796f78580e1a" group-title="S8 TV" , 🟢 23:30 01/01 ⚽ Al Nassr vs Al Hilal (NGƯỜI KHỈ) [flv]
 https://flv.lauthaitv.cc/live/nassr-hilal-ksapro-khi.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f845a1c8-7257-4f22-83f7-dacd1c8bb529" group-title="S8 TV" , 00:30 02/01 ⚽ Burnley vs Sheffield United (NGƯỜI CAT) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f845a1c8-7257-4f22-83f7-dacd1c8bb529" group-title="S8 TV" , 🟢 00:30 02/01 ⚽ Burnley vs Sheffield United (NGƯỜI CÁO) [hls]
 https://hls.lauthaitv.cc/live/burnley-shef-eflchamp/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f845a1c8-7257-4f22-83f7-dacd1c8bb529" group-title="S8 TV" , 00:30 02/01 ⚽ Burnley vs Sheffield United (NGƯỜI CAT) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f845a1c8-7257-4f22-83f7-dacd1c8bb529" group-title="S8 TV" , 🟢 00:30 02/01 ⚽ Burnley vs Sheffield United (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/burnley-shef-eflchamp.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/8af03bd8-a8e2-41cc-8ca9-bc54d5591a90" group-title="S8 TV" , 03:00 02/01 ⚽ Leeds United vs Everton (NGƯỜI LỬNG) [hls]
