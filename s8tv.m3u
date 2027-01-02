@@ -1,33 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/2f72c419-5263-4b34-bbc7-655a6f0e50f0" group-title="S8 TV" , 🟢 11:00 02/01 ⚽ Wellington Phoenix vs Newcastle Jets (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/well-new-aleague/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/2f72c419-5263-4b34-bbc7-655a6f0e50f0" group-title="S8 TV" , 🟢 11:00 02/01 ⚽ Wellington Phoenix vs Newcastle Jets (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/well-new-aleague.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5e20f7d3-02ae-4e0e-9094-48ec6aca046e" group-title="S8 TV" , 12:50 02/01 ⚽ Sydney FC Women vs Brisbane Roar Women (NGƯỜI THỎ) [hls]
-https://hls.lauthaitv.cc/live/sydw-brisw-ausw/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/5e20f7d3-02ae-4e0e-9094-48ec6aca046e" group-title="S8 TV" , 12:50 02/01 ⚽ Sydney FC Women vs Brisbane Roar Women (NGƯỜI THỎ) [flv]
-https://flv.lauthaitv.cc/live/sydw-brisw-ausw.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/230b1c6c-72d6-4a76-81dd-54b9bfc0148e" group-title="S8 TV" , 13:00 02/01 ⚽ Canberra United Women vs Melbourne City Women (NGƯỜI BẠC) [hls]
-https://hls.lauthaitv.cc/live/canbw-melbw-ausw/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/230b1c6c-72d6-4a76-81dd-54b9bfc0148e" group-title="S8 TV" , 13:00 02/01 ⚽ Canberra United Women vs Melbourne City Women (NGƯỜI BẠC) [flv]
-https://flv.lauthaitv.cc/live/canbw-melbw-ausw.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/214f191b-776c-45f3-9d91-5fc0846e3e7e" group-title="S8 TV" , 14:00 02/01 ⚽ Western Sydney Wanderers Women vs Adelaide United Women (NGƯỜI TRÂU) [hls]
-https://hls.lauthaitv.cc/live/wsw-adelw-ausw/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/214f191b-776c-45f3-9d91-5fc0846e3e7e" group-title="S8 TV" , 14:00 02/01 ⚽ Western Sydney Wanderers Women vs Adelaide United Women (NGƯỜI TRÂU) [flv]
-https://flv.lauthaitv.cc/live/wsw-adelw-ausw.flv
-
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/43cda94f-4931-48be-a7f6-1a13160fda49" group-title="S8 TV" , 15:40 02/01 ⚽ Sydney FC vs Brisbane Roar (NGƯỜI THỎ) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/43cda94f-4931-48be-a7f6-1a13160fda49" group-title="S8 TV" , 🟢 15:40 02/01 ⚽ Sydney FC vs Brisbane Roar (NGƯỜI THỎ) [hls]
 https://hls.lauthaitv.cc/live/syd-bris-aleague/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/43cda94f-4931-48be-a7f6-1a13160fda49" group-title="S8 TV" , 15:40 02/01 ⚽ Sydney FC vs Brisbane Roar (NGƯỜI THỎ) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/43cda94f-4931-48be-a7f6-1a13160fda49" group-title="S8 TV" , 🟢 15:40 02/01 ⚽ Sydney FC vs Brisbane Roar (NGƯỜI THỎ) [flv]
 https://flv.lauthaitv.cc/live/syd-bris-aleague.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/16cfbe87-6672-477d-91ad-adfdf2c77a2a" group-title="S8 TV" , 18:00 02/01 ⚽ Thep Xanh Nam Dinh vs Xuan Thien Phu Tho (NGƯỜI NẶN) [hls]
@@ -36,10 +12,10 @@ https://hls.lauthaitv.cc/live/namd-phut-viecup/index.m3u8
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/16cfbe87-6672-477d-91ad-adfdf2c77a2a" group-title="S8 TV" , 18:00 02/01 ⚽ Thep Xanh Nam Dinh vs Xuan Thien Phu Tho (NGƯỜI NẶN) [flv]
 https://flv.lauthaitv.cc/live/namd-phut-viecup.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/66dcfdb2-286d-4a9c-ab4b-f748c5dc1d8a" group-title="S8 TV" , 18:00 02/01 ⚽ Song Lam Nghe An vs PVF CAND (NGƯỜI CÁO) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/66dcfdb2-286d-4a9c-ab4b-f748c5dc1d8a" group-title="S8 TV" , 🟢 18:00 02/01 ⚽ Song Lam Nghe An vs PVF CAND (NGƯỜI CÁO) [hls]
 https://hls.lauthaitv.cc/live/slna-pvfc-viecup/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/66dcfdb2-286d-4a9c-ab4b-f748c5dc1d8a" group-title="S8 TV" , 18:00 02/01 ⚽ Song Lam Nghe An vs PVF CAND (NGƯỜI CÁO) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/66dcfdb2-286d-4a9c-ab4b-f748c5dc1d8a" group-title="S8 TV" , 🟢 18:00 02/01 ⚽ Song Lam Nghe An vs PVF CAND (NGƯỜI CÁO) [flv]
 https://flv.lauthaitv.cc/live/slna-pvfc-viecup.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/12d7d663-c5c7-4ca1-9584-f8d0bce9ae84" group-title="S8 TV" , 18:00 02/01 ⚽ Bac Ninh FC vs Van Hien (NGƯỜI THỎ) [hls]
@@ -48,10 +24,10 @@ https://hls.lauthaitv.cc/live/bacn-vanh-viecup/index.m3u8
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/12d7d663-c5c7-4ca1-9584-f8d0bce9ae84" group-title="S8 TV" , 18:00 02/01 ⚽ Bac Ninh FC vs Van Hien (NGƯỜI THỎ) [flv]
 https://flv.lauthaitv.cc/live/bacn-vanh-viecup.flv
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f20fd764-601a-4e64-8fe0-889f1663a64a" group-title="S8 TV" , 18:30 02/01 ⚽ Cagliari vs Genoa (NGƯỜI SÓI) [hls]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f20fd764-601a-4e64-8fe0-889f1663a64a" group-title="S8 TV" , 🟢 18:30 02/01 ⚽ Cagliari vs Genoa (NGƯỜI SÓI) [hls]
 https://hls.lauthaitv.cc/live/cagl-geno-seriea/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f20fd764-601a-4e64-8fe0-889f1663a64a" group-title="S8 TV" , 18:30 02/01 ⚽ Cagliari vs Genoa (NGƯỜI SÓI) [flv]
+#EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/f20fd764-601a-4e64-8fe0-889f1663a64a" group-title="S8 TV" , 🟢 18:30 02/01 ⚽ Cagliari vs Genoa (NGƯỜI SÓI) [flv]
 https://flv.lauthaitv.cc/live/cagl-geno-seriea.flv
 
 #EXTINF:-1 tvg-logo="https://s8tvkc.top/wp-json/s8-image/279ba102-63c8-43aa-8e3c-3597fa2a4708" group-title="S8 TV" , 19:30 02/01 ⚽ Dundee vs Dundee United (NGƯỜI TRÂU) [hls]
